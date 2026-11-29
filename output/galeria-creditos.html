@@ -1,0 +1,120 @@
+<div id="galeria-creditos-plan">
+  <div class="viz-controls">
+    <label class="form-label" for="gc-cantidad">Ajolotes depositados: <output id="gc-total" class="tabular-nums">10 / 18</output>
+      <input id="gc-cantidad" class="form-range" type="range" min="0" max="18" value="10">
+    </label>
+  </div>
+  <svg class="gc-plano" role="img" aria-labelledby="gc-titulo gc-descripcion"></svg>
+  <div class="text-small text-muted" aria-live="polite" id="gc-estado">10 puestos ocupados; los 8 restantes conservan su espacio.</div>
+</div>
+<style>
+  #galeria-creditos-plan { display: grid; gap: calc(var(--font-size-base) * .5); }
+  #galeria-creditos-plan .gc-plano { width: 100%; display: block; }
+  #galeria-creditos-plan .gc-plano text { fill: var(--foreground); font-family: inherit; }
+  #galeria-creditos-plan .gc-pared { fill: var(--background); stroke: color-mix(in srgb, var(--foreground) 50%, var(--background)); stroke-width: 1; }
+  #galeria-creditos-plan .gc-piso { fill: color-mix(in srgb, var(--foreground) 5%, var(--background)); }
+  #galeria-creditos-plan .gc-camino { fill: none; stroke: color-mix(in srgb, var(--foreground) 18%, var(--background)); stroke-width: 18; }
+  #galeria-creditos-plan .gc-cuadro { fill: color-mix(in srgb, var(--viz-series-1) 16%, var(--background)); stroke: var(--viz-series-1); stroke-width: 1; }
+  #galeria-creditos-plan .gc-rescatado { fill: var(--viz-series-1); }
+  #galeria-creditos-plan .gc-pendiente { fill: var(--background); stroke: var(--muted-foreground); stroke-dasharray: 2 2; }
+</style>
+<script>
+(() => {
+  const root = document.getElementById('galeria-creditos-plan');
+  const svg = root.querySelector('.gc-plano');
+  const slider = root.querySelector('#gc-cantidad');
+  const total = root.querySelector('#gc-total');
+  const status = root.querySelector('#gc-estado');
+  const ns = 'http://www.w3.org/2000/svg';
+  let count = 10;
+  const savedCount = state => {
+    const value = state?.modelContent?.ajolotesDepositados;
+    return Number.isInteger(value) ? Math.max(0, Math.min(18, value)) : 10;
+  };
+  count = savedCount(window.openai?.widgetState);
+  function add(tag, attrs, value) {
+    const node = document.createElementNS(ns, tag);
+    Object.entries(attrs).forEach(([key, val]) => node.setAttribute(key, val));
+    if (value !== undefined) node.textContent = value;
+    svg.append(node);
+    return node;
+  }
+  function text(x, y, value, anchor = 'middle') {
+    return add('text', { x, y, 'text-anchor': anchor, 'dominant-baseline': 'middle', 'font-size': 12 }, value);
+  }
+  function room(x, y, w, first, number, animals) {
+    add('rect', { x, y, width: w, height: 82, class: 'gc-pared' });
+    add('rect', { x: x + 1, y: y + 18, width: w - 2, height: 63, class: 'gc-piso' });
+    const step = (w - 20) / number;
+    for (let i = 0; i < number; i++) {
+      const cx = x + 10 + step * (i + .5);
+      const index = first + i;
+      if (animals) {
+        add('circle', { cx, cy: y + 28, r: Math.min(8, step * .3), class: index <= count ? 'gc-rescatado' : 'gc-pendiente' });
+      } else {
+        add('rect', { x: cx - Math.min(8, step * .33), y: y + 8, width: Math.min(16, step * .66), height: 25, class: 'gc-cuadro' });
+      }
+      text(cx, y + 49, String(index).padStart(2, '0'));
+    }
+    text(x + w / 2, y + 69, animals ? 'Nombre / adjetivo' : 'Pared de exposición');
+  }
+  function center(x, y, w, h) {
+    add('rect', { x, y, width: w, height: h, class: 'gc-pared' });
+    add('rect', { x: x + 1, y: y + 18, width: w - 2, height: h - 19, class: 'gc-piso' });
+    add('rect', { x: x + w * .15, y: y + 15, width: w * .7, height: 60, class: 'gc-cuadro' });
+    text(x + w / 2, y + 39, 'Los cinco');
+    text(x + w / 2, y + 58, 'Créditos');
+    add('circle', { cx: x + w / 2, cy: y + h - 48, r: 7, class: 'gc-rescatado' });
+    text(x + w / 2, y + h - 24, 'Apareces aquí');
+  }
+  function draw() {
+    const w = Math.max(280, Math.round(svg.getBoundingClientRect().width || 736));
+    const narrow = w < 620;
+    const height = narrow ? 888 : 378;
+    svg.setAttribute('viewBox', `0 0 ${w} ${height}`);
+    svg.style.height = `${height}px`;
+    svg.replaceChildren();
+    add('title', { id: 'gc-titulo' }, 'Propuesta de distribución de la galería');
+    add('desc', { id: 'gc-descripcion' }, 'Vestíbulo central con el cuadro de los cinco y el punto de aparición. A la izquierda tres salas con siete, seis y siete cuadros. A la derecha tres salas con seis puestos de ajolotes cada una. Los puestos se ocupan en orden según la cantidad depositada.');
+    if (!narrow) {
+      const wing = (w - 200) / 2;
+      const cx = wing + 30;
+      const rx = w - wing;
+      const rw = wing - 12;
+      text(wing / 2, 15, 'IZQUIERDA · 20 CUADROS');
+      text(w / 2, 15, 'VESTÍBULO');
+      text(rx + rw / 2, 15, 'DERECHA · 18 AJOLOTES');
+      add('path', { d: `M${wing - 8} 85 V317 M${wing - 8} 201 H${cx} M${cx + 140} 201 H${rx + 8} M${rx + 8} 85 V317`, class: 'gc-camino' });
+      center(cx, 78, 140, 244);
+      [7, 6, 7].forEach((n, row) => {
+        room(8, 44 + row * 116, rw - 14, row === 0 ? 1 : row === 1 ? 8 : 14, n, false);
+        room(rx + 20, 44 + row * 116, rw - 14, row * 6 + 1, 6, true);
+      });
+    } else {
+      text(w / 2, 14, 'VESTÍBULO CENTRAL');
+      center((w - 190) / 2, 32, 190, 160);
+      text(w / 2, 224, 'ALA IZQUIERDA · 20 CUADROS');
+      add('path', { d: `M${w - 18} 272 V480`, class: 'gc-camino' });
+      [7, 6, 7].forEach((n, row) => room(8, 244 + row * 96, w - 42, row === 0 ? 1 : row === 1 ? 8 : 14, n, false));
+      text(w / 2, 554, 'ALA DERECHA · 18 AJOLOTES');
+      add('path', { d: `M18 600 V808`, class: 'gc-camino' });
+      [0, 1, 2].forEach(row => room(34, 576 + row * 96, w - 42, row * 6 + 1, 6, true));
+    }
+    slider.value = String(count);
+    total.textContent = `${count} / 18`;
+    status.textContent = `${count} puestos ocupados; los ${18 - count} restantes conservan su espacio.`;
+  }
+  slider.addEventListener('input', () => { count = Number(slider.value); draw(); });
+  slider.addEventListener('change', () => {
+    window.openai?.setWidgetState?.({ modelContent: { ajolotesDepositados: count }, privateContent: null }).catch(() => {});
+  });
+  window.addEventListener('openai:set_globals', event => {
+    if (event.detail?.globals?.widgetState !== undefined) {
+      count = savedCount(event.detail.globals.widgetState);
+      draw();
+    }
+  });
+  new ResizeObserver(draw).observe(svg);
+  draw();
+})();
+</script>
