@@ -454,6 +454,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.59
@@ -544,6 +552,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -25.9
@@ -688,6 +704,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -13.7
@@ -798,6 +822,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -20.27
@@ -1065,6 +1097,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -23.04
@@ -9060,6 +9100,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -21.1
@@ -9550,6 +9598,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -23.5
@@ -11674,6 +11730,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2730552450892270058, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -13538,6 +13602,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -23.5
@@ -13644,6 +13716,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16.1
@@ -15145,6 +15225,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -25.74
@@ -15231,6 +15319,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -18.6
@@ -17855,6 +17951,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.47
@@ -18325,6 +18429,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -21.1
@@ -18521,6 +18633,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16.1
@@ -18880,6 +19000,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.3
@@ -19001,6 +19129,14 @@ PrefabInstance:
     - target: {fileID: 832895063974926156, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Name
       value: CUADRO GALERIA ---------
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2900481459390767655, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
@@ -28896,6 +29032,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.75
@@ -29033,6 +29177,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.3
@@ -29777,6 +29929,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -18.6
@@ -30305,6 +30465,14 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 736123561}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_RenderMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_AdditionalShaderChannelsFlag
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3315976057728152273, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalPosition.x
       value: -25.9
