@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c1949080effb24446b6fac1221c86caa
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - avisoE: {fileID: 3885783816087437863, guid: 80b8d5c7b207ad646b118f4dd255b5bc, type: 3}
+  - canvasDetalle: {instanceID: 0}
+  - versionSatanica: {instanceID: 0}
+  - versionCristiana: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

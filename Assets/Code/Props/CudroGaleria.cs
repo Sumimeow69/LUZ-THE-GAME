@@ -1,0 +1,177 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+
+[RequireComponent(typeof(BoxCollider2D))]
+public class CudroGaleria : MonoBehaviour
+{
+
+    [Header("Desbloqueo")]
+    [SerializeField] private string idCuadro;
+    [SerializeField] private bool esCuadroCreditos;
+
+    [Header("Aspecto en la sala")]
+    [SerializeField] private GameObject arteEnPared;
+    [SerializeField] private GameObject visualBloqueado;
+
+    [Header("Flecha de cambio de version")]
+    [SerializeField] private GameObject flechaSiguiente;
+
+    private bool desbloqueado;
+    private bool cristianaDesbloqueada;
+
+    [Header("//////////////////////")]
+
+    [Header("Objetos de este cuadro")]
+    [SerializeField] private GameObject avisoE;
+    [SerializeField] private GameObject canvasDetalle;
+    [SerializeField] private GameObject versionSatanica;
+    [SerializeField] private GameObject versionCristiana;
+
+    private readonly HashSet<Collider2D> contactosJugador = new();
+
+    private bool abierto;
+    private float escalaTiempoAnterior;
+
+    // Solo un cuadro a la vez
+    private static CudroGaleria cuadroAbierto;
+
+    // Evita que 'E' cierre uno y abra otro en 1 mismo frame
+    private static int ultimoFrameE = -1;
+
+    private void Awake()
+    {
+        GetComponent<BoxCollider2D>().isTrigger = true;
+
+        desbloqueado =
+            esCuadroCreditos ||
+            ProgresoGaleria.CuadroDesbloqueado(idCuadro);
+
+        cristianaDesbloqueada =
+            !esCuadroCreditos ||
+            ProgresoGaleria.JuegoTerminado;
+
+        canvasDetalle.SetActive(false);
+        avisoE.SetActive(false);
+
+        if (arteEnPared != null)
+            arteEnPared.SetActive(desbloqueado);
+
+        if (visualBloqueado != null)
+            visualBloqueado.SetActive(!desbloqueado);
+
+        MostrarVersion(false);
+    }
+
+    private void Update()
+    {
+        var teclado = Keyboard.current;
+
+        if (teclado == null)
+            return;
+
+        if (abierto)
+        {
+            if (teclado.eKey.wasPressedThisFrame)
+            {
+                ultimoFrameE = Time.frameCount;
+                Cerrar();
+                return;
+            }
+
+            bool derecha =
+                teclado.dKey.wasPressedThisFrame ||
+                teclado.rightArrowKey.wasPressedThisFrame;
+
+            bool izquierda =
+                teclado.aKey.wasPressedThisFrame ||
+                teclado.leftArrowKey.wasPressedThisFrame;
+
+            if (derecha)
+                MostrarVersion(true);
+            else if (izquierda)
+                MostrarVersion(false);
+
+            return;
+        }
+
+        bool puedeAbrir =
+            desbloqueado &&
+            contactosJugador.Count > 0 &&
+            cuadroAbierto == null &&
+         Time.timeScale > 0f;
+
+        avisoE.SetActive(puedeAbrir);
+
+        if (puedeAbrir &&
+            teclado.eKey.wasPressedThisFrame &&
+            ultimoFrameE != Time.frameCount)
+        {
+            ultimoFrameE = Time.frameCount;
+            Abrir();
+        }
+    }
+
+    private void Abrir()
+    {
+        abierto = true;
+        cuadroAbierto = this;
+
+        // Cada apertura comienza en satanica
+        MostrarVersion(false);
+
+        avisoE.SetActive(false);
+        canvasDetalle.SetActive(true);
+
+        escalaTiempoAnterior = Time.timeScale;
+        Time.timeScale = 0f;
+    }
+
+    private void MostrarVersion(bool cristiana)
+    {
+        bool mostrarCristiana =
+            cristiana && cristianaDesbloqueada;
+
+        versionSatanica.SetActive(!mostrarCristiana);
+        versionCristiana.SetActive(mostrarCristiana);
+
+        if (flechaSiguiente != null)
+            flechaSiguiente.SetActive(cristianaDesbloqueada);
+    }
+
+    private void Cerrar()
+    {
+        if (!abierto)
+            return;
+
+        abierto = false;
+        canvasDetalle.SetActive(false);
+
+        Time.timeScale = escalaTiempoAnterior;
+
+        if (cuadroAbierto == this)
+            cuadroAbierto = null;
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.GetComponentInParent<movementpj>() != null)
+            contactosJugador.Add(other);
+    }
+
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        contactosJugador.Remove(other);
+    }
+
+    private void OnDisable()
+    {
+        Cerrar();
+
+        contactosJugador.Clear();
+
+        if (avisoE != null)
+            avisoE.SetActive(false);
+    }
+}

@@ -3,6 +3,10 @@ using System.Collections;
 
 public class cuadroscript : MonoBehaviour
 {
+    [Header("Identificador para la galeria")]
+    [SerializeField] private string idCuadro;
+    [Header("//////////////////////////////")]
+
     [SerializeField] private Transform puntoSalida;
     [SerializeField] private GameObject aviso;
 
@@ -73,6 +77,7 @@ public class cuadroscript : MonoBehaviour
         PrepararOculto();
 
         IsInside = true;
+        ProgresoGaleria.DesbloquearCuadro(idCuadro);
         OcultarAviso();
 
         eventoCuadro.SetActive(true);

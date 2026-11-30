@@ -1038,7 +1038,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1038605251
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 32767
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8595179791085240469, guid: 287881821ed09a849b35f97b065988dc, type: 3}
@@ -2540,10 +2540,22 @@ MonoBehaviour:
   capaJugador:
     serializedVersion: 2
     m_Bits: 0
+  capaObstaculos:
+    serializedVersion: 2
+    m_Bits: 0
   transformJugador: {fileID: 1139503909}
   tiempoParaPerderVista: 3
   velocidadPatrulla: 5
   velocidadPersecucion: 5
+  luzPersecucion: {fileID: 0}
+  opacidadMaxima: 1
+  velocidadOpacidad: 0.5
+  fuenteDeteccion: {fileID: 0}
+  sonidoDeteccion: {fileID: 0}
+  volumenDeteccion: 1
+  filtroPersecucion: {fileID: 0}
+  duracionFade: 0.25
+  indicador: {fileID: 0}
 --- !u!114 &868030791 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5098132241795616785, guid: 80b8d5c7b207ad646b118f4dd255b5bc, type: 3}
@@ -3219,11 +3231,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 129ed830f9ca2ae4ca01cf0296a07f37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Playerinteract
+  idNivelGaleria: 
+  esUltimoNivel: 0
+  fuenteAlmacen: {fileID: 0}
+  sonidoDeposito: {fileID: 0}
+  sonidoCompletado: {fileID: 0}
+  sonidoSinAjolotes: {fileID: 0}
+  volumenAlmacen: 1
+  textoAlmacen: {fileID: 0}
   AvisoAlmacen: {fileID: 2007777937}
   escenaSiguiente: 1
+  fuenteRecoleccion: {fileID: 0}
+  sonidoRecoleccion: {fileID: 0}
+  volumenRecoleccion: 1
+  sonidoPerdidaAjolotes: {fileID: 0}
+  volumenPerdidaAjolotes: 1
+  pitchesRecoleccion:
+  - 1
+  - 1.1
+  - 1.2
+  - 1.3
+  - 1.4
+  - 1.5
   textoAjolotes: {fileID: 631202175}
   ajolotesTotales: 3
   spriteCofre: {fileID: 2070588943}
+  demoraEntrada: 0.2
+  indicador: {fileID: 0}
 --- !u!1 &1144828156
 GameObject:
   m_ObjectHideFlags: 0
@@ -4956,7 +4990,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 9, y: 16.399994}
+  m_AnchoredPosition: {x: 9, y: 16.400024}
   m_SizeDelta: {x: 50, y: 50}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &1728887219

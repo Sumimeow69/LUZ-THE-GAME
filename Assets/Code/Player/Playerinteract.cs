@@ -8,6 +8,13 @@ using System.Collections.Generic;
 public class Playerinteract : MonoBehaviour
 {
 
+
+    [Header("Progreso de la galeria")]
+    [SerializeField] private string idNivelGaleria;
+    [SerializeField] private bool esUltimoNivel;
+
+    [Header("///////////////////////")]
+
     [Header("Sonidos del almacen")]
     [SerializeField] private AudioSource fuenteAlmacen;
     [SerializeField] private AudioClip sonidoDeposito;
@@ -167,6 +174,9 @@ public class Playerinteract : MonoBehaviour
         }
 
         ajolotesAlmacenados += ajolotesRecolectados;
+
+        ProgresoGaleria.RegistrarDeposito(idNivelGaleria,ajolotesAlmacenados);
+
         ajolotesRecolectados = 0;
 
         fila.Limpiar();
@@ -566,6 +576,10 @@ public class Playerinteract : MonoBehaviour
         scenemanagerboton.nivelParaReplay =
             UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
         Time.timeScale = escalaTiempoAnterior;
+
+        if (esUltimoNivel)
+            ProgresoGaleria.RegistrarFinal(); //Curi foto real
+
         UnityEngine.SceneManagement.SceneManager.LoadScene(escenaSiguiente);
     }
 

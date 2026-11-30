@@ -2299,7 +2299,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1038605251
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 32767
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8595179791085240469, guid: 287881821ed09a849b35f97b065988dc, type: 3}
@@ -4260,7 +4260,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -545755819
-  m_SortingLayer: 3
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8595179791085240469, guid: 287881821ed09a849b35f97b065988dc, type: 3}
@@ -4498,9 +4498,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a5ca73dbd4c57448b2cd3bcf1187387, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::cuadroscript
+  idCuadro: 
   puntoSalida: {fileID: 0}
   aviso: {fileID: 1942536350}
   eventoCuadro: {fileID: 535496645}
+  spriteIntegrado: {fileID: 0}
+  grupoBotones: {fileID: 0}
+  fadeSprite: 0.15
+  fadeBotones: 0.1
+  esperaCamaraTP: 0.3
+  fadeSpriteTP: 0.4
+  fadeBotonesTP: 0.2
+  retrasoBotones: 0.1
+  fuenteCuadro: {fileID: 0}
+  sonidoEntrada: {fileID: 0}
+  volumenEntrada: 1
   IsInside: 0
 --- !u!1 &1103264160
 GameObject:
@@ -4868,11 +4880,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 129ed830f9ca2ae4ca01cf0296a07f37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Playerinteract
+  idNivelGaleria: 
+  esUltimoNivel: 0
+  fuenteAlmacen: {fileID: 0}
+  sonidoDeposito: {fileID: 0}
+  sonidoCompletado: {fileID: 0}
+  sonidoSinAjolotes: {fileID: 0}
+  volumenAlmacen: 1
+  textoAlmacen: {fileID: 0}
   AvisoAlmacen: {fileID: 2007777937}
   escenaSiguiente: 1
+  fuenteRecoleccion: {fileID: 0}
+  sonidoRecoleccion: {fileID: 0}
+  volumenRecoleccion: 1
+  sonidoPerdidaAjolotes: {fileID: 0}
+  volumenPerdidaAjolotes: 1
+  pitchesRecoleccion:
+  - 1
+  - 1.1
+  - 1.2
+  - 1.3
+  - 1.4
+  - 1.5
   textoAjolotes: {fileID: 631202175}
   ajolotesTotales: 4
   spriteCofre: {fileID: 2070588943}
+  demoraEntrada: 0.2
+  indicador: {fileID: 0}
 --- !u!1 &1169610600
 GameObject:
   m_ObjectHideFlags: 0
@@ -4951,7 +4985,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1038605251
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4253220527175854984, guid: 84b8abcd05477454dabe52c248fd7ab0, type: 3}
@@ -5355,7 +5389,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1038605251
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2579084431147332244, guid: ed3d76ca5c8cc1c4b9ca3fffc8a122e4, type: 3}
@@ -5698,7 +5732,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -545755819
-  m_SortingLayer: 3
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8595179791085240469, guid: 287881821ed09a849b35f97b065988dc, type: 3}
@@ -6040,9 +6074,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a5ca73dbd4c57448b2cd3bcf1187387, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::cuadroscript
+  idCuadro: 
   puntoSalida: {fileID: 0}
   aviso: {fileID: 1587131447}
   eventoCuadro: {fileID: 17958893}
+  spriteIntegrado: {fileID: 0}
+  grupoBotones: {fileID: 0}
+  fadeSprite: 0.15
+  fadeBotones: 0.1
+  esperaCamaraTP: 0.3
+  fadeSpriteTP: 0.4
+  fadeBotonesTP: 0.2
+  retrasoBotones: 0.1
+  fuenteCuadro: {fileID: 0}
+  sonidoEntrada: {fileID: 0}
+  volumenEntrada: 1
   IsInside: 0
 --- !u!1001 &1533762784
 PrefabInstance:
@@ -7243,7 +7289,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -545755819
-  m_SortingLayer: 3
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8595179791085240469, guid: 287881821ed09a849b35f97b065988dc, type: 3}
@@ -7395,7 +7441,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1038605251
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2566629791644224092, guid: 54e83540ebf813e4d8bfecb55944cbe5, type: 3}
@@ -7504,7 +7550,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 9, y: 16.399994}
+  m_AnchoredPosition: {x: 9, y: 16.400024}
   m_SizeDelta: {x: 50, y: 50}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &1728887219
@@ -8851,9 +8897,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a5ca73dbd4c57448b2cd3bcf1187387, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::cuadroscript
+  idCuadro: 
   puntoSalida: {fileID: 0}
   aviso: {fileID: 1601694522}
   eventoCuadro: {fileID: 1660501011}
+  spriteIntegrado: {fileID: 0}
+  grupoBotones: {fileID: 0}
+  fadeSprite: 0.15
+  fadeBotones: 0.1
+  esperaCamaraTP: 0.3
+  fadeSpriteTP: 0.4
+  fadeBotonesTP: 0.2
+  retrasoBotones: 0.1
+  fuenteCuadro: {fileID: 0}
+  sonidoEntrada: {fileID: 0}
+  volumenEntrada: 1
   IsInside: 0
 --- !u!1 &1989222967
 GameObject:
