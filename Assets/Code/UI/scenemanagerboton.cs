@@ -20,4 +20,13 @@ public class scenemanagerboton : MonoBehaviour
             SceneManager.LoadScene(nivelParaReplay);
         }
     }
+
+    public void ResetPrefs()
+    {
+
+            PlayerPrefs.DeleteAll();
+            PlayerPrefs.Save();
+
+    }
+
 }

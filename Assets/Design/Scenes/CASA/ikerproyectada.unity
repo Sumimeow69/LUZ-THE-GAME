@@ -5681,7 +5681,7 @@ PrefabInstance:
       objectReference: {fileID: 519420031}
     - target: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: idCuadro
-      value: 'casa_heroefeliz '
+      value: casa_heroefeliz
       objectReference: {fileID: 0}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
