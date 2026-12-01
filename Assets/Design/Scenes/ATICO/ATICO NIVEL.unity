@@ -60631,6 +60631,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2515530379997340284, guid: 5d82a1d9e7228534c873d89283ba2e82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 17.64
+      objectReference: {fileID: 0}
+    - target: {fileID: 2515530379997340284, guid: 5d82a1d9e7228534c873d89283ba2e82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.38
+      objectReference: {fileID: 0}
+    - target: {fileID: 3471493147949063003, guid: 5d82a1d9e7228534c873d89283ba2e82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.22
+      objectReference: {fileID: 0}
+    - target: {fileID: 3471493147949063003, guid: 5d82a1d9e7228534c873d89283ba2e82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6843324638708717760, guid: 5d82a1d9e7228534c873d89283ba2e82, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6843324638708717760, guid: 5d82a1d9e7228534c873d89283ba2e82, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.75
+      objectReference: {fileID: 0}
     - target: {fileID: 7677126707250589660, guid: 5d82a1d9e7228534c873d89283ba2e82, type: 3}
       propertyPath: m_Name
       value: SpawnHikari
