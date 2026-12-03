@@ -26,6 +26,10 @@ public class Playerinteract : MonoBehaviour
 
     private bool completandoNivel = false;
     private float escalaTiempoAnterior;
+    private bool pasadizoFinalAbierto;
+
+    [Header("Pasadizo final opcional")]
+    [SerializeField] private GameObject bloquePasadizoFinal;
 
     [Header("ALMACEN SETTINGS")]
 
@@ -195,7 +199,7 @@ public class Playerinteract : MonoBehaviour
         }
 
         // Caso 2: con este depósito completa el total.
-        if (ajolotesAlmacenados >= ajolotesTotales)
+        if (!pasadizoFinalAbierto && ajolotesAlmacenados >= ajolotesTotales)
         {
             completandoNivel = true;
             escalaTiempoAnterior = Time.timeScale;
@@ -561,7 +565,7 @@ public class Playerinteract : MonoBehaviour
 
     private IEnumerator CompletarNivel()
     {
-        // Esperar para que cambiar de escena no corte el sonido final.
+        // Esperar a que termine el sonido de completar el almacén.
         float espera = 0f;
 
         if (fuenteAlmacen != null && sonidoCompletado != null)
@@ -579,6 +583,14 @@ public class Playerinteract : MonoBehaviour
 
         if (esUltimoNivel)
             ProgresoGaleria.RegistrarFinal(); //Curi foto real
+
+        if (bloquePasadizoFinal != null)
+        {
+            pasadizoFinalAbierto = true;
+            completandoNivel = false;
+            bloquePasadizoFinal.SetActive(false);
+            yield break;
+        }
 
         UnityEngine.SceneManagement.SceneManager.LoadScene(escenaSiguiente);
     }
