@@ -38756,6 +38756,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1168686064}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: intensidadShake
+      value: 0.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: transformJugador
       value: 
       objectReference: {fileID: 762959341}
