@@ -9769,6 +9769,8 @@ MonoBehaviour:
   intensidadShake: 0.25
   velocidadPatrulla: 4
   velocidadPersecucion: 5
+  limiteVelocidadPersecucion: 7
+  tiempoParaVelocidadMaxima: 10
   luzPersecucion: {fileID: 404692130}
   opacidadMaxima: 1
   velocidadOpacidad: 2

@@ -866,7 +866,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
       propertyPath: ajolotesTotales
-      value: 8
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
       propertyPath: fuenteRecoleccion
@@ -35640,7 +35640,7 @@ PrefabInstance:
       objectReference: {fileID: 774084019}
     - target: {fileID: 9192840543093782906, guid: e4b3336c8650dbc4996d578374e0d5e5, type: 3}
       propertyPath: necesariosParaGanar
-      value: 8
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 9192840543093782906, guid: e4b3336c8650dbc4996d578374e0d5e5, type: 3}
       propertyPath: presets.Array.data[0].ajolotes.Array.size
