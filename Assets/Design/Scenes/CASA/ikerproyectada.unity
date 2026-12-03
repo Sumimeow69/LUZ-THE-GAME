@@ -10100,7 +10100,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2526657199400753152, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5112293519576353503, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: m_Enabled
@@ -10184,15 +10184,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[0].tiempoEnZona
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[1].tiempoEnZona
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[2].tiempoEnZona
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[3].tiempoEnZona
@@ -62875,11 +62875,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -30.14
+      value: -27.97
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -32.02
+      value: -32.26
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -63267,7 +63267,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2063971123}
   m_Layer: 0
-  m_Name: Habitacion Ajolotes
+  m_Name: Pasillo Superior
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

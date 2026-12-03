@@ -59,7 +59,10 @@ public class IAZone : MonoBehaviour
 
     [Header("Velocidades")]
     public float velocidadPatrulla = 5f;
-    public float velocidadPersecucion = 6f;
+    public float velocidadPersecucion = 5.5f;
+    [SerializeField] private float limiteVelocidadPersecucion = 7f;
+    [SerializeField] private float tiempoParaVelocidadMaxima = 10f;
+    private float velocidadActualPersecucion;
 
     private NavMeshAgent agent;
     private EstadoIA estadoActual = EstadoIA.Patrullando;
@@ -86,6 +89,7 @@ public class IAZone : MonoBehaviour
     private void Awake()
     {
         animator = GetComponentInChildren<Animator>();
+        velocidadActualPersecucion = velocidadPersecucion;
     }
 
     void Start()
@@ -103,8 +107,22 @@ public class IAZone : MonoBehaviour
         duracionGiroActual = duracionMirarCadaLado;
         agent = GetComponent<NavMeshAgent>();
         agent.speed = velocidadPatrulla;
+        velocidadActualPersecucion = velocidadPersecucion;
 
         PrepararNuevaZona(true, false);
+    }
+
+    private void OnValidate()
+    {
+        if (tiempoParaVelocidadMaxima < 0.01f)
+        {
+            tiempoParaVelocidadMaxima = 0.01f;
+        }
+
+        if (limiteVelocidadPersecucion < velocidadPersecucion)
+        {
+            limiteVelocidadPersecucion = velocidadPersecucion;
+        }
     }
 
     private void ActualizarLuzPersecucion()
@@ -247,6 +265,7 @@ public class IAZone : MonoBehaviour
             {
                 estadoActual = EstadoIA.Persiguiendo;
                 mirandoAlrededor = false;
+                velocidadActualPersecucion = velocidadPersecucion;
 
                 bool debeTransformar = false;
                 if (!transformacionPermanente)
@@ -279,7 +298,7 @@ public class IAZone : MonoBehaviour
                 else if (agent != null)
                 {
                     agent.isStopped = false;
-                    agent.speed = velocidadPersecucion;
+                    agent.speed = velocidadActualPersecucion;
                 }
             }
 
@@ -299,6 +318,7 @@ public class IAZone : MonoBehaviour
     private IEnumerator SecuenciaTransformacion()
     {
         transformandose = true;
+        velocidadActualPersecucion = velocidadPersecucion;
 
         if (agent != null)
         {
@@ -331,7 +351,7 @@ public class IAZone : MonoBehaviour
         if (agent != null && estadoActual == EstadoIA.Persiguiendo)
         {
             agent.isStopped = false;
-            agent.speed = velocidadPersecucion;
+            agent.speed = velocidadActualPersecucion;
         }
     }
 
@@ -390,6 +410,7 @@ public class IAZone : MonoBehaviour
 
         estadoActual = EstadoIA.Patrullando;
         transformandose = false;
+        velocidadActualPersecucion = velocidadPersecucion;
 
         if (scriptMovimientoJugador != null)
         {
@@ -634,6 +655,15 @@ public class IAZone : MonoBehaviour
 
         if (transformJugador != null && agent != null && !agent.isStopped)
         {
+            float aceleracion = (limiteVelocidadPersecucion - velocidadPersecucion) / tiempoParaVelocidadMaxima;
+
+            velocidadActualPersecucion = Mathf.MoveTowards(
+                velocidadActualPersecucion,
+                limiteVelocidadPersecucion,
+                aceleracion * Time.deltaTime
+            );
+
+            agent.speed = velocidadActualPersecucion;
             agent.SetDestination(transformJugador.position);
         }
     }

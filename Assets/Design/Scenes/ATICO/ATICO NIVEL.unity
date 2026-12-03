@@ -38469,7 +38469,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 20.98
+      value: 20.63
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -38825,11 +38825,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[2].tiempoEnZona
-      value: 7
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[3].tiempoEnZona
-      value: 7
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[4].tiempoEnZona
@@ -43083,7 +43083,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.61
+      value: 0.42
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -47045,7 +47045,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.48
+      value: -9.88
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -47982,7 +47982,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 12.99
+      value: 10.07
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -49703,7 +49703,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -28.62
+      value: -30.32
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -58337,7 +58337,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -35.73
+      value: -35.53
       objectReference: {fileID: 0}
     - target: {fileID: 1001598191929873506, guid: ea2209bea38afe5418c95f45f37a45cd, type: 3}
       propertyPath: m_LocalPosition.z
