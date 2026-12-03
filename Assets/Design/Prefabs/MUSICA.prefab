@@ -44,7 +44,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: a107e58d678ca9d4d9b9ab5a63ec20f2, type: 3}
+  m_Resource: {fileID: 8300000, guid: 6d2f9483064ae3d4290a852b241d1848, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -142,7 +142,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a4d2191e022bcb94bb3555700844a0f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Musicamanager
-  musica: {fileID: 8300000, guid: a107e58d678ca9d4d9b9ab5a63ec20f2, type: 3}
+  musica: {fileID: 8300000, guid: 6d2f9483064ae3d4290a852b241d1848, type: 3}
   volumen: 0.35
   jesus: {fileID: 0}
   hikari: {fileID: 0}
