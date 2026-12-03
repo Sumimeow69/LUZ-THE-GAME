@@ -2320,6 +2320,17 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &451223540 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8805472542647612145, guid: 1edee317d2a92244c820a1d2339ed17e, type: 3}
+  m_PrefabInstance: {fileID: 506533552}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 451223535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
 --- !u!1001 &460805290
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32880,6 +32891,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2526657199400753152, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
   m_PrefabInstance: {fileID: 2030159726}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &529276449 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1514642505832686936, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+  m_PrefabInstance: {fileID: 2030159726}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &540180543
 GameObject:
   m_ObjectHideFlags: 0
@@ -34076,6 +34092,10 @@ PrefabInstance:
       value: triangulo cercania
       objectReference: {fileID: 0}
     - target: {fileID: 3054258844661810341, guid: 6b5e661ce601b174e8511c1e3f4ef974, type: 3}
+      propertyPath: hikari
+      value: 
+      objectReference: {fileID: 529276449}
+    - target: {fileID: 3054258844661810341, guid: 6b5e661ce601b174e8511c1e3f4ef974, type: 3}
       propertyPath: jugador
       value: 
       objectReference: {fileID: 129694157}
@@ -35168,6 +35188,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8650579543305011368, guid: 32ca43cc5b9ca2b4ca0739b2ddb8c2d2, type: 3}
+      propertyPath: jesus
+      value: 
+      objectReference: {fileID: 129694157}
+    - target: {fileID: 8650579543305011368, guid: 32ca43cc5b9ca2b4ca0739b2ddb8c2d2, type: 3}
+      propertyPath: hikari
+      value: 
+      objectReference: {fileID: 529276449}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -79734,6 +79762,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1057514865597896511, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1514642505832686936, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.31
@@ -79782,6 +79814,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8281729857382882044, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: indicador
+      value: 
+      objectReference: {fileID: 826941622}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: camaraParaShake
       value: 
@@ -79794,6 +79834,10 @@ PrefabInstance:
       propertyPath: zonas.Array.size
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: filtroPersecucion
+      value: 
+      objectReference: {fileID: 451223540}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: velocidadPatrulla
       value: 4
