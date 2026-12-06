@@ -5138,6 +5138,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (ROJO 3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -5168,6 +5176,14 @@ PrefabInstance:
       objectReference: {fileID: -3873586132766583576, guid: 8b6aaec525d805a46a593a61d7517144, type: 3}
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
@@ -5865,6 +5881,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (ROJO 1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4151259370774037922, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: cuadroDestino
       value: 
@@ -5892,6 +5916,14 @@ PrefabInstance:
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8410077193606520925, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
@@ -6255,6 +6287,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (ROJO 2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -6277,6 +6317,14 @@ PrefabInstance:
       objectReference: {fileID: 4051754306427124327, guid: a597ea5d6d3866c42994269ae865c3b9, type: 3}
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
@@ -7489,6 +7537,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (VERDE 2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4151259370774037922, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: cuadroDestino
       value: 
@@ -7528,6 +7584,14 @@ PrefabInstance:
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
@@ -9016,6 +9080,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (VERDE 3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -9062,6 +9134,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
@@ -11585,6 +11665,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (VERDE 1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -11632,6 +11720,14 @@ PrefabInstance:
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
@@ -35490,6 +35586,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (ROJO 4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -35517,6 +35621,14 @@ PrefabInstance:
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
@@ -36108,6 +36220,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (AZUL 3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4151259370774037922, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: cuadroDestino
       value: 
@@ -36146,6 +36266,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
@@ -62490,6 +62618,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (AZUL 2)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -62537,6 +62673,14 @@ PrefabInstance:
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8410077193606520925, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
@@ -62800,6 +62944,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO SATANICO (AZUL 1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4151259370774037922, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: cuadroDestino
       value: 
@@ -62839,6 +62991,14 @@ PrefabInstance:
     - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8410077193606520925, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_IsActive
