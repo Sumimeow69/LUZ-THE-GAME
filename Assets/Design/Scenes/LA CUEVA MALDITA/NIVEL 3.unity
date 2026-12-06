@@ -1595,7 +1595,7 @@ MonoBehaviour:
     DefaultMode: 2
   DefaultBlend:
     Style: 1
-    Time: 0.3
+    Time: 0.42
     CustomCurve:
       serializedVersion: 2
       m_Curve: []

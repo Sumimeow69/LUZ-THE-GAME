@@ -117,9 +117,12 @@ public class cuadroscript : MonoBehaviour
 
         grupoBotones.SetActive(true);
 
-        // Activar el parpadeo.
+        // Reiniciar el parpadeo solo en las flechas activas de este cuadro.
         foreach (Animator animador in animadoresBotones)
         {
+            if (animador == null || !animador.gameObject.activeInHierarchy)
+                continue;
+
             animador.enabled = true;
             animador.Rebind();
             animador.Update(0f);
@@ -187,6 +190,20 @@ public class cuadroscript : MonoBehaviour
     {
         return camara != null && eventoCuadro != null &&
                camara.IsChildOf(eventoCuadro.transform);
+    }
+
+    public cuadroscript GetDestinoTP(int indiceTecla)
+    {
+        foreach (ButtonScript boton in botones)
+        {
+            if (boton == null)
+                continue;
+
+            cuadroscript destino = boton.GetDestinoParaTecla(indiceTecla);
+            if (destino != null && destino != this)
+                return destino;
+        }
+        return null;
     }
 
     public Transform GetPuntoSalida()

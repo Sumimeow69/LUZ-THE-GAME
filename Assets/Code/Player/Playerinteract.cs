@@ -86,6 +86,7 @@ public class Playerinteract : MonoBehaviour
     private bool teletransportando = false;
 
     private bool salidaPendiente = false;
+    private int teclaTPPendiente = -1; // W=0, A=1, S=2, D=3; -1 = ninguna.
 
     [Header("Entrada y salida del cuadro")]
     [SerializeField, Min(0f)] private float demoraEntrada = 0.2f;
@@ -180,11 +181,16 @@ public class Playerinteract : MonoBehaviour
         if (completandoNivel)
         {
             salidaPendiente = false;
+            teclaTPPendiente = -1;
             return;
         }
 
+        if (Time.timeScale == 0f)
+            return;
+
         bool presionoE = Keyboard.current != null &&
                          Keyboard.current.eKey.wasPressedThisFrame;
+        int teclaTP = LeerTeclaTP();
 
         bool enTransicion = entrandoAlCuadro ||
                             teletransportando ||
@@ -194,7 +200,15 @@ public class Playerinteract : MonoBehaviour
         {
             // Recordar una salida mientras entra o llega por TP.
             if (presionoE && cuadroActual != null)
+            {
                 salidaPendiente = true;
+                teclaTPPendiente = -1;
+            }
+            else if (!salidaPendiente && teclaTP >= 0)
+            {
+                // Guardar la direccion, para usar las conexiones del cuadro de llegada.
+                teclaTPPendiente = teclaTP;
+            }
 
             return;
         }
@@ -203,6 +217,7 @@ public class Playerinteract : MonoBehaviour
         if (salidaPendiente)
         {
             salidaPendiente = false;
+            teclaTPPendiente = -1;
 
             if (cuadroActual != null && cuadroActual.IsInside)
             {
@@ -211,20 +226,57 @@ public class Playerinteract : MonoBehaviour
             }
         }
 
-        if (!presionoE)
+        if (presionoE)
+        {
+            teclaTPPendiente = -1;
+            if (cuadroActual != null)
+            {
+                Interactuar();
+                // Admitir tambien E + direccion en el mismo fotograma de entrada.
+                if (entrandoAlCuadro && teclaTP >= 0)
+                    teclaTPPendiente = teclaTP;
+            }
+            else if (almacenTrigger)
+            {
+                if (AvisoAlmacen != null)
+                    AvisoAlmacen.SetActive(false);
+
+                DepositarAjolotes();
+            }
+            return;
+        }
+
+        if (cuadroActual == null || !cuadroActual.IsInside)
+        {
+            teclaTPPendiente = -1;
+            return;
+        }
+
+        if (teclaTP >= 0)
+            teclaTPPendiente = teclaTP;
+
+        if (teclaTPPendiente < 0 || !cuadroActual.ListoParaTP)
             return;
 
-        if (cuadroActual != null)
-        {
-            Interactuar();
-        }
-        else if (almacenTrigger)
-        {
-            if (AvisoAlmacen != null)
-                AvisoAlmacen.SetActive(false);
+        // Consumir una sola vez, incluso si este cuadro no tiene esa direccion.
+        int direccion = teclaTPPendiente;
+        teclaTPPendiente = -1;
+        cuadroscript destino = cuadroActual.GetDestinoTP(direccion);
+        if (destino != null)
+            TeletransportarACuadro(destino);
+    }
 
-            DepositarAjolotes();
-        }
+    private static int LeerTeclaTP()
+    {
+        Keyboard teclado = Keyboard.current;
+        if (teclado == null)
+            return -1;
+
+        if (teclado.wKey.wasPressedThisFrame) return 0;
+        if (teclado.aKey.wasPressedThisFrame) return 1;
+        if (teclado.sKey.wasPressedThisFrame) return 2;
+        if (teclado.dKey.wasPressedThisFrame) return 3;
+        return -1;
     }
     private void DepositarAjolotes()
     {
@@ -296,6 +348,7 @@ public class Playerinteract : MonoBehaviour
         }
         else
         {
+            teclaTPPendiente = -1;
             // Guardar el origen antes de desactivar su camara. El jugador puede
             // abandonar el trigger antes de que el Brain procese el blend.
             cuadroSaliendo = cuadroActual;
@@ -362,6 +415,7 @@ public class Playerinteract : MonoBehaviour
         if (salida == null)
             return;
 
+        teclaTPPendiente = -1;
         StartCoroutine(TransicionEntreCuadros(destino, salida));
     }
 
@@ -685,6 +739,8 @@ public class Playerinteract : MonoBehaviour
 
     private void OnDisable()
     {
+        salidaPendiente = false;
+        teclaTPPendiente = -1;
         CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendEntradaCuadro);
         CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendSalidaCuadro);
         cuadroSaliendo = null;

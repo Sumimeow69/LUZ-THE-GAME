@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class ButtonScript : MonoBehaviour
 {
@@ -9,48 +8,17 @@ public class ButtonScript : MonoBehaviour
 
     [SerializeField, Range(0, 3)] private int indiceTecla; // [0] = W ; [1] = A ; [2] = S ; [3] = D !!!!!!!!!!!!!
 
-    private bool ejecutado = false;
     private bool disponible = false;
 
 
-    private void Update()
+    // El jugador lee WASD incluso mientras este boton esta oculto.
+    public cuadroscript GetDestinoParaTecla(int tecla)
     {
-        if (!disponible || ejecutado || Keyboard.current == null)
-        {
-            return;
-        }
-
-        bool TeclaPresionada = false;
-        
-
-        switch (indiceTecla)
-        {
-            case 0:
-                TeclaPresionada = Keyboard.current.wKey.wasPressedThisFrame;
-                break;
-
-            case 1:
-                TeclaPresionada = Keyboard.current.aKey.wasPressedThisFrame;
-                break;
-
-            case 2:
-                TeclaPresionada = Keyboard.current.sKey.wasPressedThisFrame;
-                break;
-
-            case 3:
-                TeclaPresionada = Keyboard.current.dKey.wasPressedThisFrame;
-                break;
-        }
-
-        if (TeclaPresionada)
-        {
-            Teletransportar();
-        }
+        return disponible && isActiveAndEnabled && indiceTecla == tecla
+            ? cuadroDestino
+            : null;
     }
-    private void OnEnable()
-    {
-        ejecutado = false;
-    }
+
     public void Teletransportar()
     {
         if (!disponible)
