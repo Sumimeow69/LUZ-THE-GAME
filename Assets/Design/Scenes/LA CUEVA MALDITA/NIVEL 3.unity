@@ -33849,6 +33849,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO VERDE B
@@ -35040,6 +35044,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO MAGENTA B
@@ -36418,6 +36426,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO AZUL B
@@ -37440,6 +37452,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0.92156863
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO AMARILLO B
@@ -37541,6 +37557,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO MAGENTA A
@@ -38169,6 +38189,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO ROJO A
@@ -78117,6 +78141,10 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO VERDE A
@@ -78730,6 +78758,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO ROJO B
@@ -79643,6 +79675,10 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0.92156863
       objectReference: {fileID: 0}
+    - target: {fileID: 1331195973537620910, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 290133174}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO AMARILLO A
