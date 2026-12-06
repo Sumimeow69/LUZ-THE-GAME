@@ -1,0 +1,105 @@
+{
+  "intervalSeconds": [
+    1,
+    21
+  ],
+  "updatesPerSecond": 36.95,
+  "commit": {
+    "count": 739,
+    "medianMs": 23.83,
+    "p95Ms": 26.602,
+    "wallTotalMs": 17669.658999999992,
+    "threadCpuTotalMs": 1692.5030000000004
+  },
+  "mainLoop": {
+    "count": 739,
+    "medianMs": 2.274,
+    "p95Ms": 5.246,
+    "wallTotalMs": 1980.4900000000016,
+    "threadCpuTotalMs": 1703.6319999999992
+  },
+  "screenshotCount": 450,
+  "snaps": [
+    {
+      "sec": 1,
+      "path": "output/crt-review/trace-at-1s.jpg",
+      "time": 1.007051
+    },
+    {
+      "sec": 10,
+      "path": "output/crt-review/trace-at-10s.jpg",
+      "time": 9.997649
+    },
+    {
+      "sec": 21.7,
+      "path": "output/crt-review/trace-at-21.7s.jpg",
+      "time": 14.655931
+    }
+  ],
+  "topCpuSampleLeaves": [
+    {
+      "count": 28736,
+      "functionName": "(program)"
+    },
+    {
+      "count": 2918,
+      "functionName": "requestAnimationFrame"
+    },
+    {
+      "count": 1996,
+      "functionName": "requestAnimationFrame"
+    },
+    {
+      "count": 1396,
+      "functionName": "(idle)"
+    },
+    {
+      "count": 564,
+      "functionName": "fenceSync"
+    },
+    {
+      "count": 528,
+      "functionName": "connect"
+    },
+    {
+      "count": 501,
+      "functionName": "decode"
+    },
+    {
+      "count": 26,
+      "functionName": "wasm-function[119493]"
+    },
+    {
+      "count": 25,
+      "functionName": "fillFullscreenChangeEventData"
+    },
+    {
+      "count": 24,
+      "functionName": "getGamepads"
+    },
+    {
+      "count": 22,
+      "functionName": "getBoundingClientRect"
+    },
+    {
+      "count": 20,
+      "functionName": ""
+    },
+    {
+      "count": 20,
+      "functionName": "wasm-function[119493]"
+    },
+    {
+      "count": 20,
+      "functionName": "wasm-function[119493]"
+    },
+    {
+      "count": 19,
+      "functionName": "(garbage collector)"
+    },
+    {
+      "count": 19,
+      "functionName": "wasm-function[140837]"
+    }
+  ]
+}

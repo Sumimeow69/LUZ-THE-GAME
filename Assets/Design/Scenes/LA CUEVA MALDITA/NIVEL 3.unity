@@ -743,6 +743,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 290133174}
+    - target: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: idCuadro
+      value: jesuslike
+      objectReference: {fileID: 0}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO CYAN B
@@ -35148,6 +35152,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 290133174}
+    - target: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: idCuadro
+      value: roblox
+      objectReference: {fileID: 0}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO MAGENTA B
@@ -36019,6 +36027,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 290133174}
+    - target: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: idCuadro
+      value: jesusballing
+      objectReference: {fileID: 0}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO CYAN A
@@ -37644,6 +37656,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 290133174}
+    - target: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: idCuadro
+      value: chopper
+      objectReference: {fileID: 0}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO AMARILLO B
@@ -37781,6 +37797,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 290133174}
+    - target: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: idCuadro
+      value: thanos
+      objectReference: {fileID: 0}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO MAGENTA A
@@ -80003,6 +80023,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 290133174}
+    - target: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: idCuadro
+      value: invincible
+      objectReference: {fileID: 0}
     - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO AMARILLO A
