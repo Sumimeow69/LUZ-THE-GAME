@@ -50,11 +50,6 @@ namespace NavMeshPlus.Extensions
             {
                 var lbounds = NavMeshSurface.GetWorldBounds(worldToLocal * tilemap.transform.localToWorldMatrix, tilemap.localBounds);
                 bounds.Encapsulate(lbounds);
-                if (!surface.hideEditorLogs)
-                {
-                    Debug.Log($"From Local Bounds [{tilemap.name}]: {tilemap.localBounds}");
-                    Debug.Log($"To World Bounds: {bounds}");
-                }
             }
             return bounds;
         }

@@ -71,7 +71,7 @@ public class cuadroscript : MonoBehaviour
         eventoCuadro.SetActive(false);
     }
 
-    public IEnumerator EntrarConTransicion(bool esTP = false)
+    public IEnumerator EntrarConTransicion(bool esTP = false, IEnumerator llegadaCamara = null)
     {
         EnTransicion = true;
         PrepararOculto();
@@ -84,7 +84,11 @@ public class cuadroscript : MonoBehaviour
 
         float duracionSprite = esTP ? fadeSpriteTP : fadeSprite;
 
-        if (esTP && esperaCamaraTP > 0f)
+        if (esTP && llegadaCamara != null)
+        {
+            yield return llegadaCamara;
+        }
+        else if (esTP && esperaCamaraTP > 0f)
         {
             yield return new WaitForSeconds(esperaCamaraTP);
         }
@@ -177,6 +181,12 @@ public class cuadroscript : MonoBehaviour
         IsInside = false;
         EnTransicion = false;
         PrepararOculto();
+    }
+
+    public bool EsCamaraDelCuadro(Transform camara)
+    {
+        return camara != null && eventoCuadro != null &&
+               camara.IsChildOf(eventoCuadro.transform);
     }
 
     public Transform GetPuntoSalida()

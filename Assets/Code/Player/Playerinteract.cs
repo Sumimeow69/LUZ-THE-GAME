@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 using TMPro;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine.Rendering.Universal;
+using Unity.Cinemachine;
 
 
 public class Playerinteract : MonoBehaviour
@@ -85,10 +87,32 @@ public class Playerinteract : MonoBehaviour
 
     private bool salidaPendiente = false;
 
-    [Header("Entrada al cuadro")]
+    [Header("Entrada y salida del cuadro")]
     [SerializeField, Min(0f)] private float demoraEntrada = 0.2f;
+    [InspectorName("Duracion camara entrada y salida")]
+    [Tooltip("Duracion del blend de camara al entrar y salir. Conserva la curva del Brain y no cambia los TP.")]
+    [SerializeField, Min(0f)] private float duracionCamaraEntradaCuadro = 0.25f;
 
     private bool entrandoAlCuadro = false;
+    private cuadroscript cuadroSaliendo;
+
+    [Header("Luz al entrar y salir de cuadros")]
+    [Tooltip("Si queda vacia, usa la Light2D hija de Jesus.")]
+    [SerializeField] private Light2D luzJesus;
+    [Tooltip("Opcional. Si queda vacia, crea una replica de la luz de Jesus en la Main Camera al entrar.")]
+    [SerializeField] private Light2D luzCamaraCuadros;
+    [SerializeField, Min(0f)] private float duracionCambioLuz = 0.2f;
+
+    private LuzCuadros lucesCuadros;
+
+    [Header("Encuadre durante el TP")]
+    [SerializeField] private bool abrirVistaDuranteTP = true;
+    [Tooltip("Opcional. Si queda vacia, busca la CinemachineCamera que sigue a Jesus.")]
+    [SerializeField] private CinemachineCamera camaraJesus;
+    [SerializeField, Min(0f)] private float duracionAbrirZoomTP = 0.2f;
+    [SerializeField, Min(0f)] private float duracionCerrarZoomTP = 0.2f;
+
+    private ZoomCuadros zoomCuadros;
 
     private FilaAjolotes fila;
 
@@ -101,12 +125,58 @@ public class Playerinteract : MonoBehaviour
         movimiento = GetComponent<movementpj>();
         playerCollider = GetComponent<Collider2D>();
         fila = GetComponent<FilaAjolotes>();
+        if (luzJesus == null)
+            luzJesus = GetComponentInChildren<Light2D>(true);
+        lucesCuadros = new LuzCuadros(luzJesus, luzCamaraCuadros, duracionCambioLuz);
+        zoomCuadros = new ZoomCuadros(transform, camaraJesus,
+            duracionAbrirZoomTP, duracionCerrarZoomTP);
         ActualizarTextoAjolotes();
         ActualizarTextoAlmacen();
     }
 
+    private void AjustarBlendEntradaCuadro(CinemachineCore.BlendEventParams evento)
+    {
+        if (!entrandoAlCuadro || teletransportando || cuadroActual == null ||
+            evento.Blend == null || evento.Origin is not CinemachineBrain brain ||
+            brain.OutputCamera != Camera.main)
+        {
+            return;
+        }
+
+        if (evento.Blend.CamB is CinemachineVirtualCameraBase destino &&
+            cuadroActual.EsCamaraDelCuadro(destino.transform))
+        {
+            // Mantener Ease In Out (o la curva elegida) y ajustar solo esta entrada.
+            evento.Blend.Duration = Mathf.Max(0f, duracionCamaraEntradaCuadro);
+        }
+    }
+
+    private void AjustarBlendSalidaCuadro(CinemachineCore.BlendEventParams evento)
+    {
+        if (entrandoAlCuadro || teletransportando || cuadroSaliendo == null ||
+            evento.Blend == null || evento.Origin is not CinemachineBrain brain ||
+            brain.OutputCamera != Camera.main)
+            return;
+
+        if (evento.Blend.CamA is not CinemachineVirtualCameraBase origen ||
+            !cuadroSaliendo.EsCamaraDelCuadro(origen.transform) ||
+            evento.Blend.CamB is not CinemachineVirtualCameraBase destino)
+            return;
+
+        Transform seguimiento = destino.Follow;
+        if (seguimiento == null ||
+            (seguimiento != transform && !seguimiento.IsChildOf(transform)))
+            return;
+
+        evento.Blend.Duration = Mathf.Max(0f, duracionCamaraEntradaCuadro);
+        cuadroSaliendo = null;
+        CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendSalidaCuadro);
+    }
+
     private void Update()
     {
+        lucesCuadros?.Actualizar(Time.deltaTime);
+
         if (completandoNivel)
         {
             salidaPendiente = false;
@@ -226,8 +296,13 @@ public class Playerinteract : MonoBehaviour
         }
         else
         {
-
+            // Guardar el origen antes de desactivar su camara. El jugador puede
+            // abandonar el trigger antes de que el Brain procese el blend.
+            cuadroSaliendo = cuadroActual;
+            CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendSalidaCuadro);
+            CinemachineCore.BlendCreatedEvent.AddListener(AjustarBlendSalidaCuadro);
             cuadroActual.SalirDelCuadro();
+            lucesCuadros?.Salir();
 
             spriteRenderer.enabled = true;
             movimiento.enabled = true;
@@ -239,6 +314,8 @@ public class Playerinteract : MonoBehaviour
 
     private IEnumerator EntrarAlCuadro()
     {
+        CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendSalidaCuadro);
+        cuadroSaliendo = null;
         entrandoAlCuadro = true;
 
         // Guardamos el cuadro para mantener la misma referencia.
@@ -253,11 +330,17 @@ public class Playerinteract : MonoBehaviour
         // Recién ahora se considera oculto.
         PerderAjolotes();
         spriteRenderer.enabled = false;
+        lucesCuadros?.Entrar(Camera.main);
 
         if (indicador != null)
             indicador.SetDentroDeCuadro(true);
 
+        // Cinemachine reinicia BlendCreatedEvent despues de OnEnable al arrancar Play.
+        // Escuchar el evento actual justo antes de activar la camara de entrada.
+        CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendEntradaCuadro);
+        CinemachineCore.BlendCreatedEvent.AddListener(AjustarBlendEntradaCuadro);
         yield return destino.EntrarConTransicion();
+        CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendEntradaCuadro);
 
         entrandoAlCuadro = false;
     }
@@ -290,6 +373,10 @@ public class Playerinteract : MonoBehaviour
         if (indicador != null)
             indicador.SetTeletransportandose(true);
 
+        // Abrir el encuadre antes del salto, con Jesus todavia en el cuadro de origen.
+        if (abrirVistaDuranteTP)
+            yield return zoomCuadros.Abrir();
+
         // Apagar el contenido del cuadro anterior.
         cuadroActual.DesactivarEvento();
         cuadroActual.OcultarAviso();
@@ -305,7 +392,8 @@ public class Playerinteract : MonoBehaviour
         transform.position = salida.position;
 
         // Sprite del cuadro → flechas → parpadeo y TP.
-        yield return destino.EntrarConTransicion(true);
+        IEnumerator llegadaCamara = zoomCuadros.Activo ? zoomCuadros.Llegar() : null;
+        yield return destino.EntrarConTransicion(true, llegadaCamara);
 
         teletransportando = false;
 
@@ -597,12 +685,24 @@ public class Playerinteract : MonoBehaviour
 
     private void OnDisable()
     {
+        CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendEntradaCuadro);
+        CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendSalidaCuadro);
+        cuadroSaliendo = null;
+        lucesCuadros?.Restaurar();
+        zoomCuadros?.Cancelar();
+
         if (completandoNivel)
         {
             Time.timeScale = escalaTiempoAnterior;
             StopAllCoroutines();
             completandoNivel = false;
         }
+    }
+
+    private void OnDestroy()
+    {
+        lucesCuadros?.Liberar();
+        zoomCuadros?.Cancelar();
     }
 
     public void ConfigurarObjetivoAjolotes(int cantidad)

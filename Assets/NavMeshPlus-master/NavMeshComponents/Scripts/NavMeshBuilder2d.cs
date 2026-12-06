@@ -153,7 +153,6 @@ namespace NavMeshPlus.Extensions
             {
                 CollectSources(it, sources, builder);
             }
-            if (!builder.hideEditorLogs) Debug.Log("Sources " + sources.Count);
         }
 
         public static void CollectSources(GameObject root, List<NavMeshBuildSource> sources, NavMeshBuilder2dState builder)
@@ -221,7 +220,6 @@ namespace NavMeshPlus.Extensions
                     tilemap.CompressBounds();
                 }
 
-                if (!builder.hideEditorLogs) Debug.Log($"Walkable Bounds [{tilemap.name}]: {tilemap.localBounds}");
                 var box = BoxBoundSource(NavMeshSurface.GetWorldBounds(tilemap.transform.localToWorldMatrix, tilemap.localBounds));
                 box.area = builder.defaultArea;
                 sources.Add(box);
@@ -238,7 +236,6 @@ namespace NavMeshPlus.Extensions
             mesh = builder.GetMesh(spriteRenderer.sprite);
             if (mesh == null)
             {
-                if (!builder.hideEditorLogs) Debug.Log($"{spriteRenderer.name} mesh is null");
                 return;
             }
             var src = new NavMeshBuildSource();
@@ -267,7 +264,6 @@ namespace NavMeshPlus.Extensions
             mesh = builder.GetMesh(collider);
             if (mesh == null)
             {
-                if (!builder.hideEditorLogs) Debug.Log($"{collider.name} mesh is null");
                 return;
             }
 
