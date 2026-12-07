@@ -110,4 +110,15 @@ public class transicionescenas : MonoBehaviour
 
         negro.alpha = destino;
     }
+
+
+    public bool ReservarTransicion()
+    {
+        if (enTransicion)
+            return false;
+
+        enTransicion = true;
+        negro.blocksRaycasts = true;
+        return true;
+    }
 }

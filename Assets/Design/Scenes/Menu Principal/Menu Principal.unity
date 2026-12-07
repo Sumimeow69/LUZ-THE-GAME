@@ -817,14 +817,14 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 546348339}
-        m_TargetAssemblyTypeName: transicionescenas, Assembly-CSharp
-        m_MethodName: IrAEscena
+      - m_Target: {fileID: 3029593611685238926}
+        m_TargetAssemblyTypeName: previewniveles, Assembly-CSharp
+        m_MethodName: ElegirNivel
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 1
+          m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -4627,6 +4627,135 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2058644378
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2058644380}
+  - component: {fileID: 2058644379}
+  m_Layer: 0
+  m_Name: creditspreview
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &2058644379
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058644378}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 09e0aec900a41ac42bf4497e3dab1286, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &2058644380
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058644378}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 454, y: 255.5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2092093690
 GameObject:
   m_ObjectHideFlags: 0
@@ -4808,6 +4937,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+      propertyPath: niveles.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+      propertyPath: niveles.Array.data[0].audio
+      value: 
+      objectReference: {fileID: 2058644379}
+    - target: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+      propertyPath: niveles.Array.data[0].nombre
+      value: CREDITOS
+      objectReference: {fileID: 0}
+    - target: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+      propertyPath: niveles.Array.data[0].preview
+      value: 
+      objectReference: {fileID: -5145655442850698129, guid: 66509ff0e02a11042b7ce725003d06d7, type: 3}
+    - target: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+      propertyPath: niveles.Array.data[0].indiceEscena
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7052512446470046993, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
       propertyPath: risa
       value: 
@@ -4841,6 +4990,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+--- !u!114 &3029593611685238926 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+  m_PrefabInstance: {fileID: 3029593611685238924}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d6426d78617c5548a7ca669cb554844, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::previewniveles
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4852,3 +5012,4 @@ SceneRoots:
   - {fileID: 3029593611685238924}
   - {fileID: 1680957900}
   - {fileID: 1836375547}
+  - {fileID: 2058644380}

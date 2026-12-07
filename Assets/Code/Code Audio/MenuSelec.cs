@@ -39,4 +39,16 @@ public class MenuSelec : MonoBehaviour
             instancia = null;
     }
 
+    public static void DetenerMusica()
+    {
+        if (instancia == null)
+            return;
+
+        foreach (AudioSource fuente in
+                 instancia.GetComponentsInChildren<AudioSource>(true))
+        {
+            fuente.Stop();
+        }
+    }
+
 }

@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 388813098}
   - component: {fileID: 388813097}
   - component: {fileID: 388813096}
+  - component: {fileID: 388813100}
   m_Layer: 5
   m_Name: CANVAS
   m_TagString: Untagged
@@ -223,6 +224,23 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &388813100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 388813095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06445ed056a80eb42a06178e3b794408, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FondoVictoria
+  fondo: {fileID: 442637073}
+  indiceAtico: 3
+  fondoAtico: {fileID: -7987662139860161969, guid: 3392ff4d8db4c3e4db96d47659fe602d, type: 3}
+  indiceCasa: 4
+  fondoCasa: {fileID: -4717569426101525374, guid: fc660ad272da2a7499760ed403a23335, type: 3}
 --- !u!1 &442637071
 GameObject:
   m_ObjectHideFlags: 0

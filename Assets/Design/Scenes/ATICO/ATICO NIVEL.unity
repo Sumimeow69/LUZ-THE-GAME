@@ -34913,7 +34913,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7052512446470046993, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
       propertyPath: duracionFadeIn
-      value: 2.5
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 7052512446470046993, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
       propertyPath: duracionFadeOut
