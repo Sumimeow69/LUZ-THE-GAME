@@ -6,12 +6,12 @@ public class ButtonScript : MonoBehaviour
 
     [SerializeField] private cuadroscript cuadroDestino;
 
-    [SerializeField, Range(0, 3)] private int indiceTecla; // [0] = W ; [1] = A ; [2] = S ; [3] = D !!!!!!!!!!!!!
+    [SerializeField, Range(0, 3)] private int indiceTecla; // [0] = W ; [1] = A ; [2] = S ; [3] = D !!!!!!!!!!!!!!
 
     private bool disponible = false;
 
 
-    // El jugador lee WASD incluso mientras este boton esta oculto.
+    // Guardar input
     public cuadroscript GetDestinoParaTecla(int tecla)
     {
         return disponible && isActiveAndEnabled && indiceTecla == tecla

@@ -232,7 +232,7 @@ public class Playerinteract : MonoBehaviour
             if (cuadroActual != null)
             {
                 Interactuar();
-                // Admitir tambien E + direccion en el mismo fotograma de entrada.
+                // Guardar E hasta terminar trans.
                 if (entrandoAlCuadro && teclaTP >= 0)
                     teclaTPPendiente = teclaTP;
             }
@@ -283,7 +283,7 @@ public class Playerinteract : MonoBehaviour
         if (completandoNivel)
             return;
 
-        // Caso 1: no lleva ninguno.
+        // Rojo si no lleva ninguno
         if (ajolotesRecolectados <= 0)
         {
             SonarAlmacen(sonidoSinAjolotes);
@@ -320,7 +320,7 @@ public class Playerinteract : MonoBehaviour
             efectoCofre = StartCoroutine(EfectoCofre(Color.green));
         }
 
-        // Caso 2: con este depósito completa el total.
+        // Verde y se completa el nivel
         if (!pasadizoFinalAbierto && ajolotesAlmacenados >= ajolotesTotales)
         {
             completandoNivel = true;
@@ -333,7 +333,7 @@ public class Playerinteract : MonoBehaviour
         }
         else
         {
-            // Caso 3: deposita, pero todavía faltan.
+            // Verde + faltan aún
             SonarAlmacen(sonidoDeposito);
         }
     }
@@ -349,8 +349,8 @@ public class Playerinteract : MonoBehaviour
         else
         {
             teclaTPPendiente = -1;
-            // Guardar el origen antes de desactivar su camara. El jugador puede
-            // abandonar el trigger antes de que el Brain procese el blend.
+
+            // Guardar transform antes de desactivar su camara.
             cuadroSaliendo = cuadroActual;
             CinemachineCore.BlendCreatedEvent.RemoveListener(AjustarBlendSalidaCuadro);
             CinemachineCore.BlendCreatedEvent.AddListener(AjustarBlendSalidaCuadro);
@@ -423,29 +423,29 @@ public class Playerinteract : MonoBehaviour
     {
         teletransportando = true;
 
-        // Apaga visual cue.
+        // Apaga visual cue
         if (indicador != null)
             indicador.SetTeletransportandose(true);
 
-        // Abrir el encuadre antes del salto, con Jesus todavia en el cuadro de origen.
+        // Abrir el encuadre antes del salto, con Jesus todavia en el cuadro de origen
         if (abrirVistaDuranteTP)
             yield return zoomCuadros.Abrir();
 
-        // Apagar el contenido del cuadro anterior.
+        // Apagar el contenido del cuadro anterior
         cuadroActual.DesactivarEvento();
         cuadroActual.OcultarAviso();
 
-        // Mantener a Jesús oculto y sin movimiento.
+        // Mantener a Jesús oculto y sin movimiento
         spriteRenderer.enabled = false;
         movimiento.enabled = false;
 
-        // Marcar el destino antes de moverlo para mantenerlo protegido.
+        // Marcar el destino antes de moverlo para mantenerlo protegido
         cuadroActual = destino;
         destino.IsInside = true;
 
         transform.position = salida.position;
 
-        // Sprite del cuadro → flechas → parpadeo y TP.
+        // Sprite del cuadro → flechas → parpadeo y TP
         IEnumerator llegadaCamara = zoomCuadros.Activo ? zoomCuadros.Llegar() : null;
         yield return destino.EntrarConTransicion(true, llegadaCamara);
 
@@ -475,7 +475,7 @@ public class Playerinteract : MonoBehaviour
                     cuadroActual = cuadro;
                 }
 
-                // Mostrar el aviso solamente si no esta dentro
+                // Mostrar aviso solamente si no esta dentro
                 if (cuadro != cuadroActual || !cuadro.IsInside)
                 {
                     cuadro.MostrarAviso();

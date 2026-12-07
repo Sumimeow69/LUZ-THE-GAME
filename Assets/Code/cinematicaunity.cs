@@ -7,13 +7,13 @@ public class cinematicaunity : MonoBehaviour
     [SerializeField] private movementpj jugador;
     [SerializeField] private Transform puntoJesus;
 
-    [Tooltip("movementpj, Playerinteract y PausaScript.")]
+    [Tooltip("movementpj, playerinteract y pausaScript")]
     [SerializeField] private Behaviour[] bloquear;
 
-    [Header("Inicio de la cinematica")]
+    [Header("Primer frame de la cinematica")]
     [SerializeField] private AudioSource musicaFondo;
     [SerializeField] private AudioSource puertaCerrandose;
-    [Tooltip("El contenedor LISTA AJOLOTES CINE. Solo se congelan sus animadores hijos con Controller.")]
+    [Tooltip("LISTA AJOLOTES CINE para congelar idle")]
     [SerializeField] private Transform ajolotesCine;
 
     private Rigidbody2D cuerpo;
@@ -100,7 +100,7 @@ public class cinematicaunity : MonoBehaviour
             Animator animador = animadoresAjolotes[i];
             estadosAnterioresAjolotes[i] = animador.enabled;
 
-            // La pista de movimiento del contenedor sigue disponible para Timeline.
+            
             if (animador.transform != ajolotesCine && animador.runtimeAnimatorController != null)
                 animador.enabled = false;
         }

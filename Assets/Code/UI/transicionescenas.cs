@@ -6,13 +6,13 @@ public class transicionescenas : MonoBehaviour
 {
     [SerializeField] private CanvasGroup negro;
 
-    [Header("Destino predeterminado")]
+    [Header("Destino index")]
     [SerializeField, Min(0)] private int escenaDestino;
 
-    [Header("Audio exclusivo del boton Start")]
+    [Header("Audio risa Start")]
     [SerializeField] private AudioSource risa;
 
-    [Header("Tiempos")]
+    [Header("Timings")]
     [SerializeField, Min(0f)] private float duracionFadeOut = 1f;
     [SerializeField, Min(0f)] private float esperaEnNegro = 0.2f;
     [SerializeField, Min(0f)] private float duracionFadeIn = 0.6f;
@@ -42,25 +42,25 @@ public class transicionescenas : MonoBehaviour
         enTransicion = false;
     }
 
-    // Botones normales: cambiar de escena sin risa.
+    //Sin transicion
     public void IrAEscena(int indice)
     {
         IniciarTransicion(indice, false);
     }
 
-    // Boton Start: cambiar de escena con risa.
+    // Start con risa.
     public void IrAEscenaConRisa(int indice)
     {
         IniciarTransicion(indice, true);
     }
 
-    // Destino del Inspector, sin risa.
+    
     public void CambiarEscena()
     {
         IniciarTransicion(escenaDestino, false);
     }
 
-    // Compatibilidad con el antiguo boton Start.
+    
     public void IrAlSelector()
     {
         IniciarTransicion(escenaDestino, true);
