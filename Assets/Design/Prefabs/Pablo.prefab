@@ -283,11 +283,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 129ed830f9ca2ae4ca01cf0296a07f37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Playerinteract
+  idNivelGaleria: 
+  esUltimoNivel: 0
   fuenteAlmacen: {fileID: 0}
   sonidoDeposito: {fileID: 8300000, guid: ed306294e8f22394fb738ee663e679d8, type: 3}
   sonidoCompletado: {fileID: 8300000, guid: e0cb56865c0113542a0c6cd98d649772, type: 3}
   sonidoSinAjolotes: {fileID: 0}
   volumenAlmacen: 1
+  bloquePasadizoFinal: {fileID: 0}
   textoAlmacen: {fileID: 0}
   AvisoAlmacen: {fileID: 0}
   escenaSiguiente: 6
@@ -305,6 +308,14 @@ MonoBehaviour:
   ajolotesTotales: 4
   spriteCofre: {fileID: 0}
   demoraEntrada: 0
+  duracionCamaraEntradaCuadro: 0.25
+  luzJesus: {fileID: 0}
+  luzCamaraCuadros: {fileID: 0}
+  duracionCambioLuz: 0.2
+  abrirVistaDuranteTP: 1
+  camaraJesus: {fileID: 0}
+  duracionAbrirZoomTP: 0.25
+  duracionCerrarZoomTP: 0.25
   indicador: {fileID: 0}
 --- !u!95 &7043622877856409170
 Animator:
