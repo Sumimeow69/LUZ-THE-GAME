@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: 0.38, y: 0.809}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &470832
@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Axotuber with good content
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -450,6 +450,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO JESUSBASKET 16 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Abbadon showing his new technique to Jesus and absolutely destroying
+        him.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -521,6 +526,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus showing off his moves to the terrible player Abbadon.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -918,6 +927,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO INVINCIBLE 18 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Satan winning over Jesus when he arrived to hell to save us from the
+        original sin.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -989,6 +1003,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: The real aftermath of what happened when Jesus came back from hell.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -1070,7 +1088,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: 0.03, y: 0.767}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &134988536
@@ -1093,7 +1111,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Often refered as a weirdo
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -1229,6 +1247,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO THANOS 19 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Thanatos showing of his axolotl family recipe to his cooking channel.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -1300,6 +1322,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus preparing for Christmas by making his traditional Panetonne.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -1614,7 +1640,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Has religion issues.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -1956,7 +1982,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Crash
 
 
 
@@ -8135,7 +8161,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Axel
 
 
 
@@ -8320,7 +8346,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Taffy
 
 
 
@@ -8539,7 +8565,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Loves being wacky
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -8892,7 +8918,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.72}
+  m_AnchoredPosition: {x: 0, y: 1.15}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &455684608
@@ -8915,11 +8941,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
-
-
-
-'
+  m_text: Francis
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -9607,7 +9629,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Marina
 
 
 
@@ -9946,7 +9968,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Gill
 
 
 
@@ -10603,7 +10625,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: On his 40's Crisis
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -11083,7 +11105,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: 0, y: 0.739}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &710241863
@@ -11106,7 +11128,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Loves getting sprinkles :3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -11434,7 +11456,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: 0.245, y: 0.77}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &737477111
@@ -11457,7 +11479,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Usually never leaves her tank
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -11915,6 +11937,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO ABSOLUTECINEMA 13 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Marbas posing for the fans on his iconic expression.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -11990,6 +12016,11 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus after watching another amazing portrayal of his story on Latin
+        TV.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -12102,7 +12133,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Hides in his box
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -12283,7 +12314,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: He can fix anything.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -12441,7 +12472,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: 0.045, y: 0.84}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &882807966
@@ -12464,7 +12495,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Has a blue twin brother
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -12645,7 +12676,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Saved from being ran over
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -12928,7 +12959,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Maya
 
 
 
@@ -13090,7 +13121,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.72}
+  m_AnchoredPosition: {x: 0, y: 1.173}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &916919091
@@ -13113,11 +13144,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
-
-
-
-'
+  m_text: Mochi
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -13329,7 +13356,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: A fellow starving artist
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -13671,7 +13698,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Wooper
 
 
 
@@ -13957,6 +13984,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO RenzoCreatividad 12 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Renzak watching a very obscure theatre take on axolotl rights.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -14028,6 +14059,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus paying attention on Church.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -14117,7 +14152,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: 0, y: 0.782}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1020508512
@@ -14140,7 +14175,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Saved by an Indian
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -14459,7 +14494,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.72}
+  m_AnchoredPosition: {x: 0, y: 1.169}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1071396007
@@ -14482,11 +14517,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
-
-
-
-'
+  m_text: Bubbles
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -14693,7 +14724,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.72}
+  m_AnchoredPosition: {x: 0, y: 0.903}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1129566031
@@ -14716,8 +14747,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
-
+  m_text: 'Gillbert
 
 
 '
@@ -15193,7 +15223,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Isaac
 
 
 
@@ -15494,6 +15524,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO ROBLOX 20 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Discord moderator grabbing an innocent robloxian bystander.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -15566,6 +15600,10 @@ PrefabInstance:
       propertyPath: m_LocalScale.z
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus showing a fellow bacon robloxian the true way.
+      objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
       value: roblox
@@ -15623,6 +15661,11 @@ PrefabInstance:
     - target: {fileID: 832895063974926156, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Name
       value: CUADRO EinsteinTesla 11 ---------
+      objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Malbert and Teslavius joining their big minds to create a new galaxy
+        (In a DND campaign).
       objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
@@ -15695,6 +15738,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: God showing Jesus how he created the world from the start.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -18388,6 +18435,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO CHOPPER 17 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Lil' Loki crying after his parents left him for money.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -18459,6 +18510,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus begging to God to save humanity.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -18724,7 +18779,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Axokoe
 
 
 
@@ -18898,6 +18953,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO DoesHeKnow 10 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: The whole population of hell questioning if Judas deserves hell because
+        of that fateful day.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -18969,6 +19029,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Agnostic people questioning Jesus if he actually saved them.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -19480,7 +19544,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Sprinkle
 
 
 
@@ -19654,6 +19718,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO DOGE 14 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Dogeberus showing off his muscles to twink doggy Dogesus.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -19725,6 +19793,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Dogesus showing who's the real deal to twink Dogeberus.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -20144,7 +20216,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Crafty
 
 
 
@@ -20490,7 +20562,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: He loves bubble baths
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -20671,7 +20743,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Globox
 
 
 
@@ -21064,7 +21136,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Renzo
+  m_text: 'Nina
 
 
 
@@ -21226,7 +21298,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: 0.07, y: 0.84}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1930692279
@@ -21249,7 +21321,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Wants to become a game dev
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -21430,7 +21502,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Has the biggest gills
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -29801,6 +29873,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO JESUSLIKE 15 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Gideon showing his not so kind gesture learned from Hadela.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -29872,6 +29948,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Christ being a good buddy to everyone.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -30405,7 +30485,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7401139797898552478, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -30620,7 +30700,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.84}
+  m_AnchoredPosition: {x: -0.047, y: 0.802}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2025555097
@@ -30643,7 +30723,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Wants to become an artist
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
@@ -31116,7 +31196,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: en la crisis de los 40
+  m_text: Thinks Globox is silly
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
