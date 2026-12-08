@@ -580,6 +580,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO HEROEFELIS 8 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Sanguine accepting his own eternal suffering in hell.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -655,6 +659,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Christ relaxing knowing most followers will join him in heaven happily.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -756,6 +764,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO ASGORE 6 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Baphomet Gore running over the poor axolotl roaming through the highway.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -831,6 +843,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus saving every poor axolotl left on the street.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -9204,6 +9220,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Dantalion's most normal expression when he's told he's hell's greatest
+        sinner.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -9275,6 +9296,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus Christ's cutest winning smile when we acknowledge him as our savior.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -9726,6 +9751,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Mideo showing on 666 News that Jesus is a stinker.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -9801,6 +9830,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus Christ showing the world that he's the way.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -11235,7 +11268,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 1}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -13778,6 +13811,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO CHADVIRGIN 9 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Geek Jesus got owned by chad demon.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -13849,6 +13886,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Chad Jesus destroys virgin demon.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -19085,6 +19126,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO ALONSO 5 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: The happiest party hosted in hell by Azazel.
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -19156,6 +19201,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus duplicating the fish for his apostles' reunion.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -19770,7 +19819,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.9066668, y: 3.68}
+    oldSize: {x: 6.25, y: 5.0875}
     newSize: {x: 1.25, y: 1.0175}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -19818,6 +19867,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO GALERIA ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2860560610651179117, guid: 4bcdb6ab0ebb17c4983c3aa8bf920a7c, type: 3}
     - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_RenderMode
       value: 0
@@ -19921,7 +19974,7 @@ PrefabInstance:
     - target: {fileID: 8818272848234623866, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -6544120445141049578, guid: d96f90a6dd697df4bad9cf34715c22f2, type: 3}
+      objectReference: {fileID: 2860560610651179117, guid: 4bcdb6ab0ebb17c4983c3aa8bf920a7c, type: 3}
     - target: {fileID: 8818272848234623866, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Color.a
       value: 1
@@ -29929,6 +29982,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CUADRO PABLOGUERRA 7 ---------
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Pablo's happiest day on hell.
+      objectReference: {fileID: 0}
     - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Camera
       value: 
@@ -29992,6 +30049,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Jesus' saddest day on heaven.
       objectReference: {fileID: 0}
     - target: {fileID: 7181355854946788414, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: idCuadro
@@ -30829,6 +30890,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: Hell Anders teaching the "TOP 14 most devilish ways to commit deadly
+        sins".
+      objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -30900,6 +30966,10 @@ PrefabInstance:
     - target: {fileID: 4981124341955371261, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_LocalScale.z
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_text
+      value: The savior educating the world to bring the Lord's grace.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
@@ -31387,7 +31457,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1557932147875712092, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_text
-      value: El demonio Hadela haciendo un gesto completamente ofensivo.
+      value: Hadela, the demon, showing a not so kind gesture to the photographer.
       objectReference: {fileID: 0}
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
@@ -31463,7 +31533,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6181218633427861923, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_text
-      value: "Jes\xFAs saludando a sus fieles fans con un gesto muy onichan."
+      value: Jesus greeting his fellow fans with a very sugoi gesture.
       objectReference: {fileID: 0}
     - target: {fileID: 6748813205010623186, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
