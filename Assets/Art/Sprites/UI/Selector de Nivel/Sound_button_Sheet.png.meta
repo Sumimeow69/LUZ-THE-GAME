@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 6c008056e71763048becfe5395c675ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8934732152415277227
+    second: Sound_button_Sheet_0
+  - first:
+      213: 3665559773391794476
+    second: Sound_button_Sheet_1
+  - first:
+      213: -7874152024074691923
+    second: Sound_button_Sheet_2
+  - first:
+      213: 4044594298431160690
+    second: Sound_button_Sheet_3
+  - first:
+      213: -502133515382198241
+    second: Sound_button_Sheet_4
+  - first:
+      213: 4778213233309910532
+    second: Sound_button_Sheet_5
+  - first:
+      213: -1538732630153896208
+    second: Sound_button_Sheet_6
+  - first:
+      213: -6898397457719687943
+    second: Sound_button_Sheet_7
+  - first:
+      213: 160762822004727100
+    second: Sound_button_Sheet_8
+  - first:
+      213: 1898429703936432103
+    second: Sound_button_Sheet_9
+  - first:
+      213: 3615487741360125557
+    second: Sound_button_Sheet_10
+  - first:
+      213: 7674107846151836179
+    second: Sound_button_Sheet_11
+  - first:
+      213: -6977462060203194712
+    second: Sound_button_Sheet_12
+  - first:
+      213: 2287872959119449760
+    second: Sound_button_Sheet_13
+  - first:
+      213: -1214476527210793258
+    second: Sound_button_Sheet_14
+  - first:
+      213: -6272979770899837325
+    second: Sound_button_Sheet_15
+  - first:
+      213: 7536454664094313771
+    second: Sound_button_Sheet_16
+  - first:
+      213: 4209651227906675109
+    second: Sound_button_Sheet_17
+  - first:
+      213: 2883577169511546726
+    second: Sound_button_Sheet_18
+  - first:
+      213: 5286559183594619032
+    second: Sound_button_Sheet_19
+  - first:
+      213: -7731502844006755854
+    second: Sound_button_Sheet_20
+  - first:
+      213: -3457722683808345980
+    second: Sound_button_Sheet_21
+  - first:
+      213: -8320501802119851940
+    second: Sound_button_Sheet_22
+  - first:
+      213: -2954096503943288685
+    second: Sound_button_Sheet_23
+  - first:
+      213: -2027107266472792192
+    second: Sound_button_Sheet_24
+  - first:
+      213: 6693610992036651545
+    second: Sound_button_Sheet_25
+  - first:
+      213: 801442292625020079
+    second: Sound_button_Sheet_26
+  - first:
+      213: 3583367250524933865
+    second: Sound_button_Sheet_27
+  - first:
+      213: -3947851442440120073
+    second: Sound_button_Sheet_28
+  - first:
+      213: 8214234319808023849
+    second: Sound_button_Sheet_29
+  - first:
+      213: -104105200860007723
+    second: Sound_button_Sheet_30
+  - first:
+      213: -769573317389631314
+    second: Sound_button_Sheet_31
+  - first:
+      213: -6743200840810093535
+    second: Sound_button_Sheet_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sound_button_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fa6041274710480800000000000000
+      internalID: -8934732152415277227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21baf3613faed230800000000000000
+      internalID: 3665559773391794476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 13
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daada91047469b290800000000000000
+      internalID: -7874152024074691923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 8
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2714f82d519412830800000000000000
+      internalID: 4044594298431160690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1073d96a301809f0800000000000000
+      internalID: -502133515382198241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4060280ae9f9f4240800000000000000
+      internalID: 4778213233309910532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fedf5f43d255aae0800000000000000
+      internalID: -1538732630153896208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4092dbf08f340a0800000000000000
+      internalID: -6898397457719687943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 13
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d5ea25fe42b3200800000000000000
+      internalID: 160762822004727100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 10
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e75e26e1c3985a10800000000000000
+      internalID: 1898429703936432103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576bc81f1facc2230800000000000000
+      internalID: 3615487741360125557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 18
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3121be94d68ef7a60800000000000000
+      internalID: 7674107846151836179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6c2d379331b2f90800000000000000
+      internalID: -6977462060203194712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae598ba55820cf10800000000000000
+      internalID: 2287872959119449760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6fc877800552fe0800000000000000
+      internalID: -1214476527210793258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ecd405226e1f8a0800000000000000
+      internalID: -6272979770899837325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d6d2f469dd69860800000000000000
+      internalID: 7536454664094313771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 13
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a11aa3fc7fab6a30800000000000000
+      internalID: 4209651227906675109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 7
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f79276826840820800000000000000
+      internalID: 2883577169511546726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8908c3e6191ad5940800000000000000
+      internalID: 5286559183594619032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 15
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f11e0b602f24b490800000000000000
+      internalID: -7731502844006755854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4801bc3f983b300d0800000000000000
+      internalID: -3457722683808345980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5016a3e1b3a78c80800000000000000
+      internalID: -8320501802119851940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 13
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398ac3291e0f007d0800000000000000
+      internalID: -2954096503943288685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 7
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fa6446ea44ed3e0800000000000000
+      internalID: -2027107266472792192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912aef4abbb74ec50800000000000000
+      internalID: 6693610992036651545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 15
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa493e7d48b4f1b00800000000000000
+      internalID: 801442292625020079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 5
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee8e43678daab130800000000000000
+      internalID: 3583367250524933865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 28
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8d75b970a6639c0800000000000000
+      internalID: -3947851442440120073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 13
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dcafdc792def170800000000000000
+      internalID: 8214234319808023849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 7
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2f7731fd42e8ef0800000000000000
+      internalID: -104105200860007723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea04f5c252de155f0800000000000000
+      internalID: -769573317389631314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sound_button_Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 15
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1242662ff865b62a0800000000000000
+      internalID: -6743200840810093535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sound_button_Sheet_0: -8934732152415277227
+      Sound_button_Sheet_1: 3665559773391794476
+      Sound_button_Sheet_10: 3615487741360125557
+      Sound_button_Sheet_11: 7674107846151836179
+      Sound_button_Sheet_12: -6977462060203194712
+      Sound_button_Sheet_13: 2287872959119449760
+      Sound_button_Sheet_14: -1214476527210793258
+      Sound_button_Sheet_15: -6272979770899837325
+      Sound_button_Sheet_16: 7536454664094313771
+      Sound_button_Sheet_17: 4209651227906675109
+      Sound_button_Sheet_18: 2883577169511546726
+      Sound_button_Sheet_19: 5286559183594619032
+      Sound_button_Sheet_2: -7874152024074691923
+      Sound_button_Sheet_20: -7731502844006755854
+      Sound_button_Sheet_21: -3457722683808345980
+      Sound_button_Sheet_22: -8320501802119851940
+      Sound_button_Sheet_23: -2954096503943288685
+      Sound_button_Sheet_24: -2027107266472792192
+      Sound_button_Sheet_25: 6693610992036651545
+      Sound_button_Sheet_26: 801442292625020079
+      Sound_button_Sheet_27: 3583367250524933865
+      Sound_button_Sheet_28: -3947851442440120073
+      Sound_button_Sheet_29: 8214234319808023849
+      Sound_button_Sheet_3: 4044594298431160690
+      Sound_button_Sheet_30: -104105200860007723
+      Sound_button_Sheet_31: -769573317389631314
+      Sound_button_Sheet_32: -6743200840810093535
+      Sound_button_Sheet_4: -502133515382198241
+      Sound_button_Sheet_5: 4778213233309910532
+      Sound_button_Sheet_6: -1538732630153896208
+      Sound_button_Sheet_7: -6898397457719687943
+      Sound_button_Sheet_8: 160762822004727100
+      Sound_button_Sheet_9: 1898429703936432103
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

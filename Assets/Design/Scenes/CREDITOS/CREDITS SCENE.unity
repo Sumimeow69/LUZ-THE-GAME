@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.809}
+  m_AnchoredPosition: {x: 0.38, y: 0.809}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &470832
@@ -1442,21 +1442,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_Color.a
-      value: 0.84313726
+    - target: {fileID: 683359677011527493, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 249.33333
       objectReference: {fileID: 0}
-    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_Color.b
-      value: 0
+    - target: {fileID: 683359677011527493, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 49.333332
       objectReference: {fileID: 0}
-    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_Color.g
-      value: 0
+    - target: {fileID: 2191632668168776301, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 184
       objectReference: {fileID: 0}
-    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_Color.r
-      value: 0
+    - target: {fileID: 2191632668168776301, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 3963784566631206587, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_IsActive
@@ -1471,25 +1471,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5110323224604977542, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 5110323224604977542, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 2004824494}
-    - target: {fileID: 5110323224604977542, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: IrAEscena
-      objectReference: {fileID: 0}
-    - target: {fileID: 5110323224604977542, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: transicionescenas, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 5110323224604977542, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5447745308222211315, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 12.899902
@@ -1578,9 +1562,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7106664805848533980, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+    - target: {fileID: 7871627518275164774, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7959486106977434686, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
@@ -1595,7 +1579,9 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4033625113273694620, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+    - {fileID: 3630568722239982663, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
@@ -11472,7 +11458,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.77}
+  m_AnchoredPosition: {x: 0.245, y: 0.77}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &737477111
@@ -19958,7 +19944,7 @@ PrefabInstance:
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -44388813633925549, guid: bf71da633c85ba9448a7e87beb6dcc40, type: 3}
+      objectReference: {fileID: 2860560610651179117, guid: 4bcdb6ab0ebb17c4983c3aa8bf920a7c, type: 3}
     - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_RenderMode
       value: 0
@@ -20023,10 +20009,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3678651549338764793, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -6445242175049821892, guid: 54ad6eefc02e3194c8bfe989495df1b2, type: 3}
     - target: {fileID: 4156178973904763224, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_SortingOrder
       value: 1
@@ -20066,7 +20048,7 @@ PrefabInstance:
     - target: {fileID: 8818272848234623866, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -44388813633925549, guid: bf71da633c85ba9448a7e87beb6dcc40, type: 3}
+      objectReference: {fileID: 2860560610651179117, guid: 4bcdb6ab0ebb17c4983c3aa8bf920a7c, type: 3}
     - target: {fileID: 8818272848234623866, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Color.a
       value: 1
