@@ -59,6 +59,12 @@ public class TutorialSprites : MonoBehaviour
 
     private void Update()
     {
+        if (ControlesJuego.VolverPulsado)
+        {
+            ControlesJuego.ConsumirVolver();
+            gameObject.SetActive(false);
+            return;
+        }
         bool haciaDerecha = EstaPresionadaDerecha();
         bool nuevaPulsacion = haciaDerecha && !derechaPresionada;
         derechaPresionada = haciaDerecha;
@@ -136,7 +142,7 @@ public class TutorialSprites : MonoBehaviour
         }
 
         // Volver a la primera pagina deja de nuevo ambas flechas sin seleccion.
-        if (paginaActual == 0 && sistemaEventos != null)
+        if (paginaActual == 0 && sistemaEventos != null && Gamepad.current == null)
         {
             sistemaEventos.SetSelectedGameObject(null);
             // Mantener derecha no cuenta como una nueva pulsacion.

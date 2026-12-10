@@ -9,6 +9,8 @@ public class PausaScript : MonoBehaviour
     private UnityEngine.UI.Image fondoPausa;
 
     private bool enPausa;
+    public bool EnPausa => enPausa;
+    public GameObject PanelPausa => panelPausa;
     private UnityEngine.UI.Button botonPausa;
     private float alfaBotonInicial = 1f;
     private bool raycastInicial;
@@ -41,12 +43,17 @@ public class PausaScript : MonoBehaviour
         if (enPausa && (panelPausa == null || !panelPausa.activeSelf))
             Reanudar();
 
-        if (Keyboard.current != null && Keyboard.current.tabKey.wasPressedThisFrame)
+        if (ControlesJuego.PausaPulsada)
         {
             if (enPausa)
                 Reanudar();
             else
                 Pausar();
+        }
+        else if (enPausa && ControlesJuego.VolverPulsado)
+        {
+            ControlesJuego.ConsumirVolver();
+            Reanudar();
         }
         ActualizarBotonPausa();
         if (fondoPausa != null && enPausa)

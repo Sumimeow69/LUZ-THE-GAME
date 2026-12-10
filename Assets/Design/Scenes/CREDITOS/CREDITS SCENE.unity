@@ -19356,7 +19356,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: a673477c1e81d3d4fb46c42c30fc34d7, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.54
+  m_Volume: 0.444
   m_Pitch: 1.17
   Loop: 1
   Mute: 0
@@ -20008,6 +20008,14 @@ PrefabInstance:
     - target: {fileID: 3397907401232004312, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3678651549338764793, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6445242175049821892, guid: 54ad6eefc02e3194c8bfe989495df1b2, type: 3}
+    - target: {fileID: 3678651549338764793, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4156178973904763224, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_SortingOrder

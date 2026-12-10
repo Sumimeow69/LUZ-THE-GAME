@@ -195,8 +195,13 @@ public class Playerinteract : MonoBehaviour
         if (Time.timeScale == 0f)
             return;
 
-        bool presionoE = Keyboard.current != null &&
-                         Keyboard.current.eKey.wasPressedThisFrame;
+        bool presionoE = ControlesJuego.InteraccionPulsada;
+        if (cuadroActual != null && (cuadroActual.IsInside || entrandoAlCuadro || teletransportando) &&
+            ControlesJuego.VolverPulsado)
+        {
+            presionoE = true;
+            ControlesJuego.ConsumirVolver();
+        }
         int teclaTP = LeerTeclaTP();
 
         bool enTransicion = entrandoAlCuadro ||
@@ -275,15 +280,7 @@ public class Playerinteract : MonoBehaviour
 
     private static int LeerTeclaTP()
     {
-        Keyboard teclado = Keyboard.current;
-        if (teclado == null)
-            return -1;
-
-        if (teclado.wKey.wasPressedThisFrame) return 0;
-        if (teclado.aKey.wasPressedThisFrame) return 1;
-        if (teclado.sKey.wasPressedThisFrame) return 2;
-        if (teclado.dKey.wasPressedThisFrame) return 3;
-        return -1;
+        return ControlesJuego.DireccionTeleport();
     }
     private void DepositarAjolotes()
     {

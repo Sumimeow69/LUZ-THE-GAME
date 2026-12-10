@@ -65,27 +65,22 @@ public class CudroGaleria : MonoBehaviour
 
     private void Update()
     {
-        var teclado = Keyboard.current;
-
-        if (teclado == null)
-            return;
-
+        // Muestrear tambien al caminar: abrir el cuadro con un stick mantenido
+        // no debe cambiar de version hasta soltarlo y volver a inclinarlo.
+        int direccion = ControlesJuego.DireccionTeleport();
         if (abierto)
         {
-            if (teclado.eKey.wasPressedThisFrame)
+            if (ControlesJuego.InteraccionPulsada || ControlesJuego.VolverPulsado)
             {
+                ControlesJuego.ConsumirInteraccion();
+                ControlesJuego.ConsumirVolver();
                 ultimoFrameE = Time.frameCount;
                 Cerrar();
                 return;
             }
 
-            bool derecha =
-                teclado.dKey.wasPressedThisFrame ||
-                teclado.rightArrowKey.wasPressedThisFrame;
-
-            bool izquierda =
-                teclado.aKey.wasPressedThisFrame ||
-                teclado.leftArrowKey.wasPressedThisFrame;
+            bool derecha = ControlesJuego.PaginaDerecha || direccion == 3;
+            bool izquierda = ControlesJuego.PaginaIzquierda || direccion == 1;
 
             if (derecha)
                 MostrarVersion(true);
@@ -104,10 +99,11 @@ public class CudroGaleria : MonoBehaviour
         avisoE.SetActive(puedeAbrir);
 
         if (puedeAbrir &&
-            teclado.eKey.wasPressedThisFrame &&
+            ControlesJuego.InteraccionPulsada &&
             ultimoFrameE != Time.frameCount)
         {
             ultimoFrameE = Time.frameCount;
+            ControlesJuego.ConsumirInteraccion();
             Abrir();
         }
     }

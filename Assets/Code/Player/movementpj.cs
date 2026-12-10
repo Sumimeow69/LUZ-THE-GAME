@@ -73,15 +73,7 @@ public class movementpj : MonoBehaviour
         if (Time.timeScale == 0f)
             return;
 
-        movement = Vector2.zero;
-        Keyboard teclado = Keyboard.current;
-        if (teclado != null)
-        {
-            if (teclado.aKey.isPressed) movement.x = -1f;
-            if (teclado.dKey.isPressed) movement.x = 1f;
-            if (teclado.sKey.isPressed) movement.y = -1f;
-            if (teclado.wKey.isPressed) movement.y = 1f;
-        }
+        movement = ControlesJuego.Movimiento;
 
         if (animator != null && animator.runtimeAnimatorController != null)
         {
