@@ -38957,6 +38957,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2056521829}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: transicionDerrota.volumen
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[0].nombreZona
       value: Pasillos Superiores
       objectReference: {fileID: 0}
@@ -38980,6 +38984,10 @@ PrefabInstance:
       propertyPath: zonas.Array.data[5].nombreZona
       value: Pasillos Inferiores
       objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: transicionDerrota.sonidoCaptura
+      value: 
+      objectReference: {fileID: 8300000, guid: 49259c84da8b37149b81b05627499bef, type: 3}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[0].tiempoEnZona
       value: 4
@@ -40689,6 +40697,10 @@ PrefabInstance:
     - target: {fileID: 7908755339943215276, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
       propertyPath: m_Offset.y
       value: -0.29218477
+      objectReference: {fileID: 0}
+    - target: {fileID: 8935813053652828863, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
+      propertyPath: movspeed
+      value: 6.1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

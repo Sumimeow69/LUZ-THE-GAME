@@ -49,7 +49,7 @@ MonoBehaviour:
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 1
   m_Color: {r: 0.31132078, g: 0, b: 0.23832142, a: 0}
-  m_Intensity: 6.98
+  m_Intensity: 5
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 00000000c5f3306dc3dbe73d556d78dfcdd5611615dc1bee
@@ -73,7 +73,7 @@ MonoBehaviour:
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0
-  m_PointLightOuterRadius: 24.7
+  m_PointLightOuterRadius: 95.16
   m_ShapeLightParametricSides: 5
   m_ShapeLightParametricAngleOffset: 0
   m_ShapeLightParametricRadius: 1
@@ -209,6 +209,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IAZone
   zonas: []
+  duracionMirarCadaLado: 0.45
+  duracionMirarAlPerderVista: 1.1
+  velocidadAnimacionAlGirar: 0.25
+  distanciaMinimaCerca: 6
+  distanciaMaximaCerca: 14
+  probabilidadZonaCercana: 0.75
   radioDeteccion: 3
   capaJugador:
     serializedVersion: 2
@@ -218,16 +224,41 @@ MonoBehaviour:
     m_Bits: 64
   transformJugador: {fileID: 0}
   tiempoParaPerderVista: 4
+  duracionTransformacion: 0.65
+  scriptMovimientoJugador: {fileID: 0}
+  camaraParaShake: {fileID: 0}
+  duracionShake: 0.3
+  intensidadShake: 0.25
+  zoomPrimeraDeteccion: 1
+  duracionAcercamientoHikari: 0.25
+  tamanoCamaraHikari: 2.63
+  duracionRegresoDeHikari: 0.25
+  desplazamientoEnfoqueHikari: {x: 0, y: 0}
+  transicionDerrota:
+    indiceEscenaDerrota: 5
+    sonidoCaptura: {fileID: 0}
+    volumen: 1
+    esperaSinSonido: 1
+    colorJesus: {r: 1, g: 0.37278026, b: 0.3537736, a: 1}
   velocidadPatrulla: 5
   velocidadPersecucion: 6
+  limiteVelocidadPersecucion: 7
+  tiempoParaVelocidadMaxima: 10
   luzPersecucion: {fileID: 3962551759539891779}
   opacidadMaxima: 1
   velocidadOpacidad: 0.5
   fuenteDeteccion: {fileID: 5112293519576353503}
-  sonidoDeteccion: {fileID: 8300000, guid: d462cb80efb82d24c92bbb384090df46, type: 3}
+  sonidoDeteccion: {fileID: 8300000, guid: e4268d2aae9e8d74eb5ded5bb19e51b3, type: 3}
   volumenDeteccion: 1
   filtroPersecucion: {fileID: 0}
   duracionFade: 0.25
+  tensionPorCercania: 1
+  distanciaInicioTension: 13
+  distanciaMaximaTension: 2
+  pesoCrtMaximoCercania: 0.68
+  luzMaximaCercania: 0.211
+  duracionTensionCercania: 0.7
+  indicador: {fileID: 0}
 --- !u!82 &5112293519576353503
 AudioSource:
   m_ObjectHideFlags: 0
@@ -239,10 +270,10 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d462cb80efb82d24c92bbb384090df46, type: 3}
+  m_Resource: {fileID: 8300000, guid: e4268d2aae9e8d74eb5ded5bb19e51b3, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
-  m_Pitch: 1
+  m_Volume: 0.445
+  m_Pitch: 0.9
   Loop: 0
   Mute: 0
   Spatialize: 0

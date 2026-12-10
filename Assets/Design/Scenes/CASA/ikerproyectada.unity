@@ -9847,6 +9847,11 @@ MonoBehaviour:
   camaraParaShake: {fileID: 0}
   duracionShake: 0.3
   intensidadShake: 0.25
+  zoomPrimeraDeteccion: 1
+  duracionAcercamientoHikari: 0.25
+  tamanoCamaraHikari: 2.63
+  duracionRegresoDeHikari: 0.25
+  desplazamientoEnfoqueHikari: {x: 0, y: 0}
   velocidadPatrulla: 4
   velocidadPersecucion: 5
   limiteVelocidadPersecucion: 7
@@ -9859,6 +9864,12 @@ MonoBehaviour:
   volumenDeteccion: 1
   filtroPersecucion: {fileID: 2073807015}
   duracionFade: 0.25
+  tensionPorCercania: 1
+  distanciaInicioTension: 13
+  distanciaMaximaTension: 2
+  pesoCrtMaximoCercania: 0.4
+  luzMaximaCercania: 0.45
+  duracionTensionCercania: 0.7
   indicador: {fileID: 0}
 --- !u!82 &820795760
 AudioSource:
@@ -10215,7 +10226,7 @@ PrefabInstance:
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: sonidoDeteccion
       value: 
-      objectReference: {fileID: 8300000, guid: d462cb80efb82d24c92bbb384090df46, type: 3}
+      objectReference: {fileID: 8300000, guid: e4268d2aae9e8d74eb5ded5bb19e51b3, type: 3}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: transformJugador
       value: 

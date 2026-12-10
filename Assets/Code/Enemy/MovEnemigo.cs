@@ -6,6 +6,8 @@ public class MovEnemigo : MonoBehaviour
     [SerializeField] private Transform[] puntos;
     [SerializeField] private float speed = 2f;
 
+    [SerializeField] private TransicionDerrotaHikari.Ajustes transicionDerrota = new();
+
     private int puntoActual = 0;
 
     //private void Update()
@@ -33,17 +35,15 @@ public class MovEnemigo : MonoBehaviour
 
         if (other.CompareTag("Player"))
         {
-            Playerinteract player = other.gameObject.GetComponent<Playerinteract>();
+            Playerinteract player = other.GetComponentInParent<Playerinteract>();
 
             if (player != null && player.EstaDentroDelCuadro())
             {
                 return;
             }
 
-            //GUARDAR INDEX PARA BOTON REPLAY
-            scenemanagerboton.nivelParaReplay = SceneManager.GetActiveScene().buildIndex;
-
-            SceneManager.LoadScene(5);
+            Transform jesus = player != null ? player.transform : other.transform;
+            TransicionDerrotaHikari.Iniciar(jesus, transform, transicionDerrota);
         }
     }
 }

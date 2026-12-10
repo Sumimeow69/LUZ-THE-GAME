@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e63e581f0245fc44fb3851f2264b1566
+guid: 52557ca32d9aa63498c1c71104bf8618
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 35047215322658802
-    second: Captura de pantalla 2026-11-12 000846_0
+      213: -3632439594351979051
+    second: leticia_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,9 +46,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Captura de pantalla 2026-11-12 000846_0
+      name: leticia_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1128
-        height: 551
+        width: 326
+        height: 647
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2f77ca3b1438c7000800000000000000
-      internalID: 35047215322658802
+      spriteID: 5d516963f6bf69dc0800000000000000
+      internalID: -3632439594351979051
       vertices: []
       indices: 
       edges: []
@@ -151,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Captura de pantalla 2026-11-12 000846_0: 35047215322658802
+      leticia_0: -3632439594351979051
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

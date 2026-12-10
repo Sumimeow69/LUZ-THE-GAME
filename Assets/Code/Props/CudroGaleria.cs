@@ -32,7 +32,6 @@ public class CudroGaleria : MonoBehaviour
     private readonly HashSet<Collider2D> contactosJugador = new();
 
     private bool abierto;
-    private float escalaTiempoAnterior;
 
     // Solo un cuadro a la vez
     private static CudroGaleria cuadroAbierto;
@@ -100,7 +99,7 @@ public class CudroGaleria : MonoBehaviour
             desbloqueado &&
             contactosJugador.Count > 0 &&
             cuadroAbierto == null &&
-         Time.timeScale > 0f;
+            BloqueoModalUI.PuedeAbrir;
 
         avisoE.SetActive(puedeAbrir);
 
@@ -115,6 +114,9 @@ public class CudroGaleria : MonoBehaviour
 
     private void Abrir()
     {
+        if (abierto || cuadroAbierto != null || !BloqueoModalUI.IntentarAbrir(this))
+            return;
+
         abierto = true;
         cuadroAbierto = this;
 
@@ -123,9 +125,6 @@ public class CudroGaleria : MonoBehaviour
 
         avisoE.SetActive(false);
         canvasDetalle.SetActive(true);
-
-        escalaTiempoAnterior = Time.timeScale;
-        Time.timeScale = 0f;
     }
 
     private void MostrarVersion(bool cristiana)
@@ -146,9 +145,10 @@ public class CudroGaleria : MonoBehaviour
             return;
 
         abierto = false;
-        canvasDetalle.SetActive(false);
+        if (canvasDetalle != null)
+            canvasDetalle.SetActive(false);
 
-        Time.timeScale = escalaTiempoAnterior;
+        BloqueoModalUI.Liberar(this);
 
         if (cuadroAbierto == this)
             cuadroAbierto = null;

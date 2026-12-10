@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.38, y: 0.809}
+  m_AnchoredPosition: {x: 0, y: 0.809}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &470832
@@ -1442,6 +1442,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_Color.a
+      value: 0.84313726
+      objectReference: {fileID: 0}
+    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3554634448049725031, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_Color.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3963784566631206587, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -11456,7 +11472,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.245, y: 0.77}
+  m_AnchoredPosition: {x: 0, y: 0.77}
   m_SizeDelta: {x: 6.6, y: 4.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &737477111
@@ -19942,7 +19958,7 @@ PrefabInstance:
     - target: {fileID: 2366424255029560948, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 2860560610651179117, guid: 4bcdb6ab0ebb17c4983c3aa8bf920a7c, type: 3}
+      objectReference: {fileID: -44388813633925549, guid: bf71da633c85ba9448a7e87beb6dcc40, type: 3}
     - target: {fileID: 2593162493036167114, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_RenderMode
       value: 0
@@ -20007,6 +20023,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3678651549338764793, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6445242175049821892, guid: 54ad6eefc02e3194c8bfe989495df1b2, type: 3}
     - target: {fileID: 4156178973904763224, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_SortingOrder
       value: 1
@@ -20046,7 +20066,7 @@ PrefabInstance:
     - target: {fileID: 8818272848234623866, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 2860560610651179117, guid: 4bcdb6ab0ebb17c4983c3aa8bf920a7c, type: 3}
+      objectReference: {fileID: -44388813633925549, guid: bf71da633c85ba9448a7e87beb6dcc40, type: 3}
     - target: {fileID: 8818272848234623866, guid: 6f22a96750c9a1b42a0d25cc7d385919, type: 3}
       propertyPath: m_Color.a
       value: 1
@@ -30485,7 +30505,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7401139797898552478, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

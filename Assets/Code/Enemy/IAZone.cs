@@ -54,6 +54,29 @@ public class IAZone : MonoBehaviour
     [SerializeField] private float duracionShake = 0.3f;
     [SerializeField] private float intensidadShake = 0.25f;
 
+    [Header("Zoom de la primera deteccion")]
+    [SerializeField] private bool zoomPrimeraDeteccion = true;
+    [SerializeField, Min(0f)] private float duracionAcercamientoHikari = 0.25f;
+    [SerializeField, Min(0.01f)] private float tamanoCamaraHikari = 2.63f;
+    [SerializeField, Min(0f)] private float duracionRegresoDeHikari = 0.25f;
+    [Tooltip("Se suma al centro visible del sprite de Hikari.")]
+    [SerializeField] private Vector2 desplazamientoEnfoqueHikari;
+
+    [Header("Derrota al tocar a Jesus")]
+    [SerializeField] private TransicionDerrotaHikari.Ajustes transicionDerrota = new();
+
+    private readonly ZoomDeteccionHikari zoomDeteccion = new();
+    private Coroutine presentacionPrimeraDeteccion;
+    private MonoBehaviour movimientoBloqueado;
+    private bool movimientoEstabaHabilitado;
+    private Playerinteract interaccionBloqueada;
+    private Rigidbody2D cuerpoBloqueado;
+    private RigidbodyConstraints2D restriccionesPrevias;
+    private Animator animacionJugadorBloqueada;
+    private float velocidadAnimacionJugadorPrevia;
+    private bool controlesBloqueados;
+    private movementpj movimientoInformado;
+
     private bool transformandose = false;
     private bool transformacionPermanente = false;
 
@@ -83,6 +106,21 @@ public class IAZone : MonoBehaviour
     [SerializeField] private Volume filtroPersecucion;
     [SerializeField, Min(0.01f)] private float duracionFade = 0.25f;
 
+    [Header("Tension por cercania antes de detectar")]
+    [SerializeField] private bool tensionPorCercania = true;
+    [Tooltip("Misma distancia lejana del pitch de la musica en tus niveles.")]
+    [SerializeField, Min(0.1f)] private float distanciaInicioTension = 13f;
+    [SerializeField, Min(0f)] private float distanciaMaximaTension = 2f;
+    [SerializeField, Range(0f, 0.9f)] private float pesoCrtMaximoCercania = 0.4f;
+    [SerializeField, Range(0f, 0.9f)] private float luzMaximaCercania = 0.45f;
+    [SerializeField, Min(0.01f)] private float duracionTensionCercania = 0.7f;
+
+    private Transform jugadorParaTension;
+    private Light2D luzPreparada;
+    private float intensidadOriginalLuz;
+    private Color colorOriginalLuz;
+    private float nivelLuzActual;
+
     [Header("Ref Visual Cue")]
     [SerializeField] private visualcuecercania indicador;
 
@@ -90,6 +128,7 @@ public class IAZone : MonoBehaviour
     {
         animator = GetComponentInChildren<Animator>();
         velocidadActualPersecucion = velocidadPersecucion;
+        PrepararLuzDeTension();
     }
 
     void Start()
@@ -125,27 +164,71 @@ public class IAZone : MonoBehaviour
         }
     }
 
-    private void ActualizarLuzPersecucion()
+    private void PrepararLuzDeTension()
     {
-        if (luzPersecucion == null)
-        {
+        if (luzPersecucion == null || luzPreparada == luzPersecucion)
             return;
-        }
+        luzPreparada = luzPersecucion;
+        intensidadOriginalLuz = luzPersecucion.intensity;
+        colorOriginalLuz = luzPersecucion.color;
+        nivelLuzActual = 0f;
+        luzPersecucion.intensity = 0f;
+    }
 
-        float objetivo = 0f;
-        if (estadoActual == EstadoIA.Persiguiendo)
+    private float CalcularCercaniaParaTension()
+    {
+        if (!tensionPorCercania)
+            return 0f;
+        Transform objetivo = transformJugador;
+        if (objetivo == null)
         {
-            objetivo = opacidadMaxima;
+            if (jugadorParaTension == null)
+            {
+                GameObject jugador = GameObject.FindGameObjectWithTag("Player");
+                if (jugador != null)
+                    jugadorParaTension = jugador.transform;
+            }
+            objetivo = jugadorParaTension;
         }
+        if (objetivo == null)
+            return 0f;
+        Playerinteract interaccion = objetivo.GetComponentInParent<Playerinteract>(true);
+        if (interaccion != null && interaccion.EstaDentroDelCuadro())
+            return 0f;
+        float lejos = Mathf.Max(distanciaInicioTension, distanciaMaximaTension + 0.1f);
+        float cercania = 1f - Mathf.InverseLerp(distanciaMaximaTension, lejos,
+            Vector2.Distance(transform.position, objetivo.position));
+        return Mathf.SmoothStep(0f, 1f, cercania);
+    }
 
-        Color color = luzPersecucion.color;
-        color.a = Mathf.MoveTowards(
-            color.a,
-            objetivo,
-            velocidadOpacidad * Time.deltaTime
-        );
+    private void ActualizarTensionVisual(float deltaTime)
+    {
+        bool persiguiendo = estadoActual == EstadoIA.Persiguiendo;
+        float cercania = CalcularCercaniaParaTension();
+        float topeCrt = Mathf.Clamp(pesoCrtMaximoCercania, 0f, 0.9f);
+        float topeLuz = Mathf.Clamp(luzMaximaCercania, 0f, 0.9f);
+        float objetivoCrt = persiguiendo ? 1f : cercania * topeCrt;
+        float objetivoLuz = persiguiendo ? 1f : cercania * topeLuz;
+        float respuesta = Mathf.Max(0.01f, duracionTensionCercania);
+        // Reserve the final jump for detection. Even at contact proximity alone stays below 1.
+        float pasoCrt = persiguiendo ? 1f / Mathf.Max(0.01f, duracionFade)
+            : Mathf.Max(topeCrt, 0.1f) / respuesta;
+        float pasoLuz = persiguiendo ? Mathf.Max(velocidadOpacidad, pasoCrt)
+            : Mathf.Max(velocidadOpacidad, Mathf.Max(topeLuz, 0.1f) / respuesta);
+        if (filtroPersecucion != null)
+            filtroPersecucion.weight = Mathf.MoveTowards(filtroPersecucion.weight,
+                objetivoCrt, pasoCrt * deltaTime);
 
-        luzPersecucion.color = color;
+        PrepararLuzDeTension();
+        nivelLuzActual = Mathf.MoveTowards(nivelLuzActual, objetivoLuz, pasoLuz * deltaTime);
+        if (luzPersecucion != null)
+        {
+            // Modulate the real light intensity while preserving the authored purple hue.
+            Color color = colorOriginalLuz;
+            color.a = 1f;
+            luzPersecucion.color = color;
+            luzPersecucion.intensity = intensidadOriginalLuz * opacidadMaxima * nivelLuzActual;
+        }
     }
 
     void Update()
@@ -166,6 +249,8 @@ public class IAZone : MonoBehaviour
             ActualizarPersecucion();
         }
 
+        ActualizarVelocidadDelJugador();
+
         if (indicador != null)
         {
             bool estaPersiguiendo = false;
@@ -176,22 +261,7 @@ public class IAZone : MonoBehaviour
             indicador.SetEnPersecucion(estaPersiguiendo);
         }
 
-        ActualizarLuzPersecucion();
-
-        if (filtroPersecucion != null)
-        {
-            float objetivo = 0f;
-            if (estadoActual == EstadoIA.Persiguiendo)
-            {
-                objetivo = 1f;
-            }
-
-            filtroPersecucion.weight = Mathf.MoveTowards(
-                filtroPersecucion.weight,
-                objetivo,
-                Time.deltaTime / duracionFade
-            );
-        }
+        ActualizarTensionVisual(Time.deltaTime);
 
         Animaciones();
     }
@@ -277,10 +347,6 @@ public class IAZone : MonoBehaviour
                 if (animator != null)
                 {
                     animator.speed = 1f;
-                    if (debeTransformar)
-                    {
-                        animator.SetBool("Transformacion", true);
-                    }
                 }
 
                 if (fuenteDeteccion != null && sonidoDeteccion != null)
@@ -293,7 +359,7 @@ public class IAZone : MonoBehaviour
 
                 if (debeTransformar)
                 {
-                    StartCoroutine(SecuenciaTransformacion());
+                    presentacionPrimeraDeteccion = StartCoroutine(SecuenciaTransformacion());
                 }
                 else if (agent != null)
                 {
@@ -319,40 +385,166 @@ public class IAZone : MonoBehaviour
     {
         transformandose = true;
         velocidadActualPersecucion = velocidadPersecucion;
-
-        if (agent != null)
+        if (agent != null && agent.isOnNavMesh)
         {
             agent.isStopped = true;
             agent.ResetPath();
+            agent.velocity = Vector3.zero;
         }
-
-        if (scriptMovimientoJugador != null)
+        BloquearJugadorDurantePresentacion();
+        try
         {
-            scriptMovimientoJugador.enabled = false;
+            if (zoomPrimeraDeteccion)
+            {
+                if (animator != null)
+                    animator.speed = 0f;
+                SpriteRenderer spriteHikari = animator != null
+                    ? animator.GetComponentInChildren<SpriteRenderer>()
+                    : GetComponentInChildren<SpriteRenderer>();
+                Vector3 centro = spriteHikari != null ? spriteHikari.bounds.center : transform.position;
+                centro += (Vector3)desplazamientoEnfoqueHikari;
+                yield return zoomDeteccion.Enfocar(centro, tamanoCamaraHikari,
+                    duracionAcercamientoHikari);
+            }
+
+            // The animation starts after the camera arrives, with its full original length.
+            if (animator != null)
+            {
+                animator.speed = 1f;
+                animator.SetBool("Transformacion", true);
+            }
+            yield return new WaitForSeconds(DuracionCompletaTransformacion());
+
+            if (zoomDeteccion.Activo)
+                yield return zoomDeteccion.Regresar(duracionRegresoDeHikari);
+            else
+                yield return ShakeCamara(duracionShake, intensidadShake);
+
+            // Refresh held/released keys while physics is still locked for this frame.
+            if (movimientoBloqueado != null)
+                movimientoBloqueado.enabled = movimientoEstabaHabilitado;
+            yield return null;
         }
-
-        yield return new WaitForSeconds(duracionTransformacion);
-
-        yield return StartCoroutine(ShakeCamara(duracionShake, intensidadShake));
-
-        if (scriptMovimientoJugador != null)
+        finally
         {
-            scriptMovimientoJugador.enabled = true;
+            zoomDeteccion.Cancelar();
+            LiberarJugadorDePresentacion();
+            if (animator != null)
+                animator.speed = 1f;
+            transformandose = false;
+            presentacionPrimeraDeteccion = null;
         }
 
-        transformandose = false;
-
+        timerPerdidaVista = 0f;
         if (JugadorEstaOculto(transformJugador))
         {
             OlvidarJugador();
             yield break;
         }
-
-        if (agent != null && estadoActual == EstadoIA.Persiguiendo)
+        if (agent != null && agent.isOnNavMesh && estadoActual == EstadoIA.Persiguiendo)
         {
             agent.isStopped = false;
             agent.speed = velocidadActualPersecucion;
         }
+    }
+
+    private float DuracionCompletaTransformacion()
+    {
+        float duracion = Mathf.Max(0f, duracionTransformacion);
+        if (animator != null && animator.runtimeAnimatorController != null)
+            foreach (AnimationClip clip in animator.runtimeAnimatorController.animationClips)
+                if (string.Equals(clip.name, "Transformacion", System.StringComparison.OrdinalIgnoreCase))
+                    duracion = Mathf.Max(duracion, clip.length);
+        return duracion;
+    }
+
+    private void BloquearJugadorDurantePresentacion()
+    {
+        if (transformJugador == null)
+            return;
+        controlesBloqueados = true;
+        movimientoBloqueado = scriptMovimientoJugador != null
+            ? scriptMovimientoJugador : transformJugador.GetComponentInParent<movementpj>(true);
+        if (movimientoBloqueado != null)
+        {
+            movimientoEstabaHabilitado = movimientoBloqueado.enabled;
+            movimientoBloqueado.enabled = false;
+        }
+        interaccionBloqueada = transformJugador.GetComponentInParent<Playerinteract>(true);
+        interaccionBloqueada?.EstablecerBloqueoPresentacionHikari(true);
+        cuerpoBloqueado = transformJugador.GetComponentInParent<Rigidbody2D>(true);
+        if (cuerpoBloqueado != null)
+        {
+            restriccionesPrevias = cuerpoBloqueado.constraints;
+            cuerpoBloqueado.linearVelocity = Vector2.zero;
+            cuerpoBloqueado.constraints |= RigidbodyConstraints2D.FreezePositionX
+                | RigidbodyConstraints2D.FreezePositionY;
+        }
+        animacionJugadorBloqueada = transformJugador.GetComponentInChildren<Animator>(true);
+        if (animacionJugadorBloqueada != null)
+        {
+            velocidadAnimacionJugadorPrevia = animacionJugadorBloqueada.speed;
+            animacionJugadorBloqueada.speed = 0f;
+        }
+    }
+
+    private void LiberarJugadorDePresentacion()
+    {
+        if (!controlesBloqueados)
+            return;
+        if (movimientoBloqueado != null)
+            movimientoBloqueado.enabled = movimientoEstabaHabilitado;
+        interaccionBloqueada?.EstablecerBloqueoPresentacionHikari(false);
+        if (cuerpoBloqueado != null)
+        {
+            cuerpoBloqueado.linearVelocity = Vector2.zero;
+            cuerpoBloqueado.constraints = restriccionesPrevias;
+        }
+        if (animacionJugadorBloqueada != null)
+            animacionJugadorBloqueada.speed = velocidadAnimacionJugadorPrevia;
+        controlesBloqueados = false;
+    }
+
+    private void ActualizarVelocidadDelJugador()
+    {
+        bool persiguiendo = estadoActual == EstadoIA.Persiguiendo && !transformandose;
+        movementpj objetivo = persiguiendo && transformJugador != null
+            ? transformJugador.GetComponentInParent<movementpj>(true) : null;
+        if (movimientoInformado != null && movimientoInformado != objetivo)
+            movimientoInformado.EstablecerPersecucion(this, false);
+        movimientoInformado = objetivo;
+        if (movimientoInformado != null)
+            movimientoInformado.EstablecerPersecucion(this, true);
+    }
+
+    private void DetenerVelocidadDeHuida()
+    {
+        if (movimientoInformado != null)
+            movimientoInformado.EstablecerPersecucion(this, false);
+        movimientoInformado = null;
+    }
+
+    private void OnDisable()
+    {
+        if (filtroPersecucion != null)
+            filtroPersecucion.weight = 0f;
+        if (luzPersecucion != null)
+            luzPersecucion.intensity = 0f;
+        nivelLuzActual = 0f;
+        DetenerVelocidadDeHuida();
+        bool cancelandoPresentacion = transformandose;
+        if (presentacionPrimeraDeteccion != null)
+        {
+            StopCoroutine(presentacionPrimeraDeteccion);
+            presentacionPrimeraDeteccion = null;
+        }
+        zoomDeteccion.Cancelar();
+        LiberarJugadorDePresentacion();
+        if (cancelandoPresentacion && animator != null)
+            animator.speed = 1f;
+        if (cancelandoPresentacion && agent != null && agent.isActiveAndEnabled && agent.isOnNavMesh)
+            agent.isStopped = false;
+        transformandose = false;
     }
 
     private IEnumerator ShakeCamara(float duracion, float magnitud)
@@ -409,13 +601,11 @@ public class IAZone : MonoBehaviour
         }
 
         estadoActual = EstadoIA.Patrullando;
+        DetenerVelocidadDeHuida();
         transformandose = false;
         velocidadActualPersecucion = velocidadPersecucion;
 
-        if (scriptMovimientoJugador != null)
-        {
-            scriptMovimientoJugador.enabled = true;
-        }
+        LiberarJugadorDePresentacion();
 
         if (animator != null)
         {
@@ -687,17 +877,15 @@ public class IAZone : MonoBehaviour
 
         if (other.CompareTag("Player"))
         {
-            Playerinteract player = other.gameObject.GetComponent<Playerinteract>();
+            Playerinteract player = other.GetComponentInParent<Playerinteract>();
 
             if (player != null && player.EstaDentroDelCuadro())
             {
                 return;
             }
 
-            //GUARDAR INDEX PARA BOTON REPLAY
-            scenemanagerboton.nivelParaReplay = SceneManager.GetActiveScene().buildIndex;
-
-            SceneManager.LoadScene(5);
+            Transform jesus = player != null ? player.transform : other.transform;
+            TransicionDerrotaHikari.Iniciar(jesus, transform, transicionDerrota);
         }
     }
 }

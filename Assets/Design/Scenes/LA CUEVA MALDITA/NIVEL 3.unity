@@ -1522,6 +1522,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
+      propertyPath: spriteCofre
+      value: 
+      objectReference: {fileID: 436149669}
+    - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
       propertyPath: AvisoAlmacen
       value: 
       objectReference: {fileID: 436149668}
@@ -1554,6 +1558,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1444382127}
     - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
+      propertyPath: sonidoAperturaPasadizo
+      value: 
+      objectReference: {fileID: 8300000, guid: 1fc922aa64b87fb45bd64049dbf6a6b0, type: 3}
+    - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
+      propertyPath: volumenAperturaPasadizo
+      value: 0.915
+      objectReference: {fileID: 0}
+    - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
       propertyPath: pitchesRecoleccion.Array.size
       value: 8
       objectReference: {fileID: 0}
@@ -1576,6 +1588,10 @@ PrefabInstance:
     - target: {fileID: 7266248056871905529, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
       propertyPath: m_Name
       value: Pablo
+      objectReference: {fileID: 0}
+    - target: {fileID: 8935813053652828863, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
+      propertyPath: movspeed
+      value: 6.75
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4104,6 +4120,11 @@ MonoBehaviour:
 --- !u!1 &436149668 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3226830845159065670, guid: 39de3c042153d8941a89b767f9aeef91, type: 3}
+  m_PrefabInstance: {fileID: 436149666}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &436149669 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 7395561027235410210, guid: 39de3c042153d8941a89b767f9aeef91, type: 3}
   m_PrefabInstance: {fileID: 436149666}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &441056483
@@ -84118,7 +84139,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ffa7a7b8aba5d34db80bba172a10849, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CargarEscenaFinal
-  indiceEscena: 7
+  indiceEscena: 9
 --- !u!1 &1964902488
 GameObject:
   m_ObjectHideFlags: 0
@@ -85012,7 +85033,7 @@ PrefabInstance:
       objectReference: {fileID: 451223540}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: velocidadPatrulla
-      value: 4
+      value: 6.27
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: distanciaMaximaCerca
@@ -85024,12 +85045,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: velocidadPersecucion
-      value: 5
+      value: 6.66
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: scriptMovimientoJugador
       value: 
       objectReference: {fileID: 129694160}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: limiteVelocidadPersecucion
+      value: 9.45
+      objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[0].nombreZona
       value: Habitacion 1

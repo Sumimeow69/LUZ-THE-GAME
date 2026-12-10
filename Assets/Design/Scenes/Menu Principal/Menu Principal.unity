@@ -4691,6 +4691,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+      propertyPath: escalaFinal
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2287636155935884066, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
       propertyPath: niveles.Array.size
       value: 1
       objectReference: {fileID: 0}

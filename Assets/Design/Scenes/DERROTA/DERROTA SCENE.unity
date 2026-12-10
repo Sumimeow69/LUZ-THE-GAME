@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 290749026}
   - component: {fileID: 290749028}
   - component: {fileID: 290749027}
+  - component: {fileID: 1829041651}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -169,14 +170,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.6603774, g: 0.019422866, b: 0, a: 0.007843138}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -966894423455572398, guid: ece4ff32a228b004ebac0efd6e63593b, type: 3}
+  m_Sprite: {fileID: -4085303335549784466, guid: 61e147448a37cd940ae0cbb0a6345267, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1003,6 +1004,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1613074605}
   m_CullTransparentMesh: 1
+--- !u!114 &1829041651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 290749025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddf6701b94664a50a35f0ac0e5377fc8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EntradaDerrota
+  duracionAparicion: 0.2
+  modoSacudida: 1
+  duracionSacudida: 0.45
+  intensidadSacudida: 100
+  frecuenciaSacudida: 75
+  rotacionSacudida: 0.8
+  escalaDuranteSacudida: 1.3
 --- !u!1 &2023664440
 GameObject:
   m_ObjectHideFlags: 0
@@ -1110,9 +1130,9 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 499d0aabde327e84f8aca8009959ef77, type: 3}
+  m_Resource: {fileID: 8300000, guid: ff8c733be89e4ed428ea32c8d0399b8f, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.572
   m_Pitch: 1
   Loop: 0
   Mute: 0

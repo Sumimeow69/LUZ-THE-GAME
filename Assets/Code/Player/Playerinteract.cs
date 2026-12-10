@@ -32,6 +32,9 @@ public class Playerinteract : MonoBehaviour
 
     [Header("Pasadizo final opcional")]
     [SerializeField] private GameObject bloquePasadizoFinal;
+    [Tooltip("Suena una sola vez al abrir el camino, usando la fuente del almacen.")]
+    [SerializeField] private AudioClip sonidoAperturaPasadizo;
+    [SerializeField, Range(0f, 1f)] private float volumenAperturaPasadizo = 1f;
 
     [Header("ALMACEN SETTINGS")]
 
@@ -94,6 +97,7 @@ public class Playerinteract : MonoBehaviour
     [Tooltip("Duracion del blend de camara al entrar y salir. Conserva la curva del Brain y no cambia los TP.")]
     [SerializeField, Min(0f)] private float duracionCamaraEntradaCuadro = 0.25f;
 
+    private bool bloqueadoPorPresentacionHikari;
     private bool entrandoAlCuadro = false;
     private cuadroscript cuadroSaliendo;
 
@@ -177,6 +181,9 @@ public class Playerinteract : MonoBehaviour
     private void Update()
     {
         lucesCuadros?.Actualizar(Time.deltaTime);
+
+        if (bloqueadoPorPresentacionHikari)
+            return;
 
         if (completandoNivel)
         {
@@ -609,6 +616,13 @@ public class Playerinteract : MonoBehaviour
         }
     }
 
+    public void EstablecerBloqueoPresentacionHikari(bool bloqueado)
+    {
+        bloqueadoPorPresentacionHikari = bloqueado;
+        salidaPendiente = false;
+        teclaTPPendiente = -1;
+    }
+
     public bool EstaDentroDelCuadro()
     {
         return cuadroActual != null && cuadroActual.IsInside;
@@ -731,6 +745,8 @@ public class Playerinteract : MonoBehaviour
             pasadizoFinalAbierto = true;
             completandoNivel = false;
             bloquePasadizoFinal.SetActive(false);
+            if (fuenteAlmacen != null && sonidoAperturaPasadizo != null)
+                fuenteAlmacen.PlayOneShot(sonidoAperturaPasadizo, volumenAperturaPasadizo);
             yield break;
         }
 
