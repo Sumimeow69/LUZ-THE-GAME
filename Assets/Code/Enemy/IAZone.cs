@@ -18,14 +18,14 @@ public struct ZonaPatrulla
 
 public class IAZone : MonoBehaviour
 {
-    [Header("Configuraci髇 de Zonas")]
+    [Header("Configuraci贸n de Zonas")]
     public List<ZonaPatrulla> zonas;
     private int zonaActualIndex = 0;
     private int puntoActualIndex = 0;
     private float timerZona = 0f;
     private bool timerZonaActivo = false;
 
-    [Header("Giro R醦ido al Llegar")]
+    [Header("Giro R谩pido al Llegar")]
     [SerializeField] private float duracionMirarCadaLado = 0.45f;
     [SerializeField] private float duracionMirarAlPerderVista = 1.1f;
     [SerializeField, Range(0f, 1f)] private float velocidadAnimacionAlGirar = 0.25f;
@@ -34,12 +34,12 @@ public class IAZone : MonoBehaviour
     private float duracionGiroActual = 0.45f;
     private bool mirarPrimeroIzquierda = true;
 
-    [Header("Encuentros por Cercan韆")]
+    [Header("Encuentros por Cercan铆a")]
     [SerializeField] private float distanciaMinimaCerca = 6f;
     [SerializeField] private float distanciaMaximaCerca = 14f;
     [SerializeField, Range(0f, 1f)] private float probabilidadZonaCercana = 0.75f;
 
-    [Header("Detecci髇 y Persecuci髇")]
+    [Header("Detecci贸n y Persecuci贸n")]
     public float radioDeteccion = 4f;
     public LayerMask capaJugador;
     public LayerMask capaObstaculos;
@@ -47,7 +47,7 @@ public class IAZone : MonoBehaviour
     public float tiempoParaPerderVista = 3f;
     private float timerPerdidaVista = 0f;
 
-    [Header("Transformaci髇 y C醡ara")]
+    [Header("Transformaci贸n y C谩mara")]
     [SerializeField] private float duracionTransformacion = 0.65f;
     [SerializeField] private MonoBehaviour scriptMovimientoJugador;
     [SerializeField] private Transform camaraParaShake;
@@ -87,6 +87,12 @@ public class IAZone : MonoBehaviour
     [SerializeField] private float tiempoParaVelocidadMaxima = 10f;
     private float velocidadActualPersecucion;
 
+    [Header("Giros mas rapidos durante la persecucion")]
+    [SerializeField, Min(1f)] private float aceleracionGiroMaxima = 80f;
+    [SerializeField, Min(0.1f)] private float tiempoParaGiroMaximo = 10f;
+    private float aceleracionGiroInicial;
+    private float tiempoPersiguiendo;
+
     private NavMeshAgent agent;
     private EstadoIA estadoActual = EstadoIA.Patrullando;
 
@@ -97,12 +103,12 @@ public class IAZone : MonoBehaviour
     [SerializeField, Range(0f, 1f)] private float opacidadMaxima = 1f;
     [SerializeField, Min(0.01f)] private float velocidadOpacidad = 0.5f;
 
-    [Header("Sonido de detecci髇")]
+    [Header("Sonido de detecci贸n")]
     [SerializeField] private AudioSource fuenteDeteccion;
     [SerializeField] private AudioClip sonidoDeteccion;
     [SerializeField, Range(0f, 1f)] private float volumenDeteccion = 1f;
 
-    [Header("Filtro de persecuci髇")]
+    [Header("Filtro de persecuci贸n")]
     [SerializeField] private Volume filtroPersecucion;
     [SerializeField, Min(0.01f)] private float duracionFade = 0.25f;
 
@@ -145,6 +151,7 @@ public class IAZone : MonoBehaviour
 
         duracionGiroActual = duracionMirarCadaLado;
         agent = GetComponent<NavMeshAgent>();
+        aceleracionGiroInicial = agent.acceleration;
         agent.speed = velocidadPatrulla;
         velocidadActualPersecucion = velocidadPersecucion;
 
@@ -334,6 +341,7 @@ public class IAZone : MonoBehaviour
             if (estadoActual == EstadoIA.Patrullando)
             {
                 estadoActual = EstadoIA.Persiguiendo;
+                tiempoPersiguiendo = 0f;
                 mirandoAlrededor = false;
                 velocidadActualPersecucion = velocidadPersecucion;
 
@@ -601,6 +609,8 @@ public class IAZone : MonoBehaviour
         }
 
         estadoActual = EstadoIA.Patrullando;
+        tiempoPersiguiendo = 0f;
+        if (agent != null) agent.acceleration = aceleracionGiroInicial;
         DetenerVelocidadDeHuida();
         transformandose = false;
         velocidadActualPersecucion = velocidadPersecucion;
@@ -855,6 +865,10 @@ public class IAZone : MonoBehaviour
 
             agent.speed = velocidadActualPersecucion;
             agent.SetDestination(transformJugador.position);
+            tiempoPersiguiendo += Time.deltaTime;
+            agent.acceleration = Mathf.Lerp(aceleracionGiroInicial,
+                Mathf.Max(aceleracionGiroInicial, aceleracionGiroMaxima),
+                Mathf.Clamp01(tiempoPersiguiendo / Mathf.Max(0.1f, tiempoParaGiroMaximo)));
         }
     }
 

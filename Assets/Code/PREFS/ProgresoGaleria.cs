@@ -5,6 +5,28 @@ public class ProgresoGaleria : MonoBehaviour
     private const string PrefijoCuadro = "galeria.cuadro.";
     private const string PrefijoAjolotes = "galeria.ajolotes.";
     private const string ClaveFinal = "galeria.juegoTerminado";
+    private const string PrefijoNivel = "progreso.completado.";
+
+    public static void RegistrarNivelCompletado(string id)
+    {
+        if (System.Array.IndexOf(IdsNiveles, id) < 0) return;
+        PlayerPrefs.SetInt(PrefijoNivel + id, 1);
+        PlayerPrefs.Save();
+    }
+
+    private static bool NivelCompletado(string id, int objetivo)
+    {
+        // Compatibilidad con partidas guardadas antes de agregar las claves de victoria.
+        return PlayerPrefs.GetInt(PrefijoNivel + id, 0) == 1 ||
+            PlayerPrefs.GetInt(PrefijoAjolotes + id, 0) >= objetivo || JuegoTerminado;
+    }
+
+    public static bool NivelDisponible(int indiceEscena)
+    {
+        if (indiceEscena == 4) return NivelCompletado("atico", 4);
+        if (indiceEscena == 8) return NivelCompletado("atico", 4) && NivelCompletado("casa", 6);
+        return true;
+    }
 
     private static readonly string[] IdsNiveles =
     {

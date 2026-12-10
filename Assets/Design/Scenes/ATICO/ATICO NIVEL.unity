@@ -34927,6 +34927,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas de transicion
       objectReference: {fileID: 0}
+    - target: {fileID: 7401139797898552478, guid: 7fc695c61cb6ad24082193af3b673ea3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -38938,7 +38942,7 @@ PrefabInstance:
       objectReference: {fileID: 794493272}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: velocidadPatrulla
-      value: 4
+      value: 5.8
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: distanciaMaximaCerca
@@ -38950,15 +38954,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: velocidadPersecucion
-      value: 5
+      value: 6.2
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: scriptMovimientoJugador
       value: 
       objectReference: {fileID: 2056521829}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: tiempoParaVelocidadMaxima
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: transicionDerrota.volumen
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: limiteVelocidadPersecucion
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[0].nombreZona
@@ -50029,6 +50041,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2191632668168776301, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 73.6
+      objectReference: {fileID: 0}
     - target: {fileID: 3963784566631206587, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -50120,6 +50136,10 @@ PrefabInstance:
     - target: {fileID: 5910325552014636842, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7909765177369720764, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -140.9
       objectReference: {fileID: 0}
     - target: {fileID: 7959486106977434686, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState

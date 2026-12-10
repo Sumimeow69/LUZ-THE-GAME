@@ -737,6 +737,7 @@ public class Playerinteract : MonoBehaviour
             UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex;
         Time.timeScale = escalaTiempoAnterior;
 
+        ProgresoGaleria.RegistrarNivelCompletado(idNivelGaleria);
         if (esUltimoNivel)
             ProgresoGaleria.RegistrarFinal(); //Curi foto real
 

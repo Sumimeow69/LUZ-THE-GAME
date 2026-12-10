@@ -9,6 +9,7 @@ public class scenemanagerboton : MonoBehaviour
 
     public void GoToScene()
     {
+        if (!ProgresoGaleria.NivelDisponible(indice)) return;
 
         UnityEngine.SceneManagement.SceneManager.LoadScene(indice);
     }

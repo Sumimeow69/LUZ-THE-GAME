@@ -85003,6 +85003,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3138441503309343847, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: m_AngularSpeed
+      value: 2000
+      objectReference: {fileID: 0}
     - target: {fileID: 8281729857382882044, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: m_Enabled
       value: 0

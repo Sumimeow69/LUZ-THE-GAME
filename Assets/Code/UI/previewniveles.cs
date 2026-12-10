@@ -39,6 +39,15 @@ public class previewniveles : MonoBehaviour
 
     private void Awake()
     {
+        foreach (var boton in FindObjectsByType<UnityEngine.UI.Button>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            int indice = boton.name.StartsWith("1 ") ? 3 : boton.name.StartsWith("2 ") ? 4 : boton.name.StartsWith("3 ") ? 8 : -1;
+            if (indice < 0) continue;
+            boton.interactable = ProgresoGaleria.NivelDisponible(indice);
+            var canvas = boton.GetComponentInParent<Canvas>();
+            if (canvas != null && canvas.GetComponent<NavegacionMenu>() == null)
+                canvas.gameObject.AddComponent<NavegacionMenu>();
+        }
         grupoPreview.alpha = 0f;
         grupoPreview.blocksRaycasts = false;
         grupoPreview.interactable = false;
@@ -56,6 +65,7 @@ public class previewniveles : MonoBehaviour
         }
 
         DatosNivel nivel = niveles[posicion];
+        if (nivel != null && !ProgresoGaleria.NivelDisponible(nivel.indiceEscena)) return;
 
         if (nivel == null ||
             nivel.preview == null ||
@@ -81,7 +91,7 @@ public class previewniveles : MonoBehaviour
         RectTransform imagen = imagenPreview.rectTransform;
         imagen.localScale = Vector3.one;
 
-        // Obtener el tamaño actualizado del Canvas.
+        // Obtener el tamaÃ±o actualizado del Canvas.
         Canvas.ForceUpdateCanvases();
 
         float anchoPantalla = contenedor.rect.width;

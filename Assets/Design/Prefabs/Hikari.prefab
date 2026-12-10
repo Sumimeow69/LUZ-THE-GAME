@@ -243,7 +243,7 @@ MonoBehaviour:
   velocidadPatrulla: 5
   velocidadPersecucion: 6
   limiteVelocidadPersecucion: 7
-  tiempoParaVelocidadMaxima: 10
+  tiempoParaVelocidadMaxima: 9
   luzPersecucion: {fileID: 3962551759539891779}
   opacidadMaxima: 1
   velocidadOpacidad: 0.5

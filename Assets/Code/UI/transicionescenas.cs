@@ -68,6 +68,7 @@ public class transicionescenas : MonoBehaviour
 
     private void IniciarTransicion(int indice, bool conRisa)
     {
+        if (!ProgresoGaleria.NivelDisponible(indice)) return;
         if (enTransicion)
             return;
 

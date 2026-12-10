@@ -9852,10 +9852,18 @@ MonoBehaviour:
   tamanoCamaraHikari: 2.63
   duracionRegresoDeHikari: 0.25
   desplazamientoEnfoqueHikari: {x: 0, y: 0}
+  transicionDerrota:
+    indiceEscenaDerrota: 5
+    sonidoCaptura: {fileID: 0}
+    volumen: 1
+    esperaSinSonido: 1
+    colorJesus: {r: 0.13333334, g: 0.003921569, b: 0, a: 1}
   velocidadPatrulla: 4
   velocidadPersecucion: 5
   limiteVelocidadPersecucion: 7
   tiempoParaVelocidadMaxima: 10
+  aceleracionGiroMaxima: 80
+  tiempoParaGiroMaximo: 10
   luzPersecucion: {fileID: 404692130}
   opacidadMaxima: 1
   velocidadOpacidad: 2
@@ -10245,16 +10253,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: velocidadPatrulla
-      value: 4
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: velocidadPersecucion
-      value: 5
+      value: 6.4
       objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: scriptMovimientoJugador
       value: 
       objectReference: {fileID: 4545521033075334951}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: tiempoParaVelocidadMaxima
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
+      propertyPath: limiteVelocidadPersecucion
+      value: 9.2
+      objectReference: {fileID: 0}
     - target: {fileID: 8587795472731212653, guid: 160b541655ef02f44a2029154a3e37be, type: 3}
       propertyPath: zonas.Array.data[0].nombreZona
       value: Habitacion 1
@@ -63660,6 +63676,14 @@ PrefabInstance:
     - target: {fileID: 3963784566631206587, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4156800587103462022, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4156800587103462022, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4728724490398229069, guid: edf799e1a9c723248b6380754cdbe229, type: 3}
       propertyPath: m_Camera
