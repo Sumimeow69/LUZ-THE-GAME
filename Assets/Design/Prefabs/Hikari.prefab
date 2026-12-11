@@ -244,6 +244,8 @@ MonoBehaviour:
   velocidadPersecucion: 6
   limiteVelocidadPersecucion: 7
   tiempoParaVelocidadMaxima: 9
+  aceleracionGiroMaxima: 80
+  tiempoParaGiroMaximo: 10
   luzPersecucion: {fileID: 3962551759539891779}
   opacidadMaxima: 1
   velocidadOpacidad: 0.5
@@ -687,12 +689,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1493566050047564151, guid: 2fd9d5d08159c874a9e7051b79515406, type: 3}
+  m_Sprite: {fileID: 2806081368001334482, guid: 1bd19ac6ed991d545861f077db77b230, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.98, y: 1.99}
+  m_Size: {x: 0.75, y: 1.375}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
