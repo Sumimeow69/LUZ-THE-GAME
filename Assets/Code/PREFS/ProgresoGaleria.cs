@@ -6,6 +6,65 @@ public class ProgresoGaleria : MonoBehaviour
     private const string PrefijoAjolotes = "galeria.ajolotes.";
     private const string ClaveFinal = "galeria.juegoTerminado";
     private const string PrefijoNivel = "progreso.completado.";
+    private const string ClavePendientes = "galeria.pendientesRevisar";
+
+    [System.Serializable]
+    private class PendientesGaleria
+    {
+        public System.Collections.Generic.List<string> elementos = new();
+    }
+
+    public static event System.Action NovedadesCambiadas;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ReiniciarEventos() => NovedadesCambiadas = null;
+
+    private static PendientesGaleria LeerPendientes()
+    {
+        string json = PlayerPrefs.GetString(ClavePendientes, "");
+        return string.IsNullOrEmpty(json) ? new PendientesGaleria()
+            : JsonUtility.FromJson<PendientesGaleria>(json) ?? new PendientesGaleria();
+    }
+
+    public static bool HayNovedades => LeerPendientes().elementos.Count > 0;
+
+    private static void AgregarPendiente(string id)
+    {
+        var pendientes = LeerPendientes();
+        if (pendientes.elementos.Contains(id)) { PlayerPrefs.Save(); return; }
+        pendientes.elementos.Add(id);
+        GuardarPendientes(pendientes);
+    }
+
+    private static void QuitarPendiente(string id)
+    {
+        var pendientes = LeerPendientes();
+        if (pendientes.elementos.Remove(id)) GuardarPendientes(pendientes);
+    }
+
+    private static void GuardarPendientes(PendientesGaleria pendientes)
+    {
+        PlayerPrefs.SetString(ClavePendientes, JsonUtility.ToJson(pendientes));
+        PlayerPrefs.Save();
+        NovedadesCambiadas?.Invoke();
+    }
+
+    public static void RevisarCuadro(string id) => QuitarPendiente("cuadro:" + id);
+    public static void RevisarFinal() => QuitarPendiente("final");
+
+    public static void RevisarGaleria()
+    {
+        if (HayNovedades) GuardarPendientes(new PendientesGaleria());
+    }
+
+    public static void RevisarAjolotes()
+    {
+        var pendientes = LeerPendientes();
+        if (pendientes.elementos.RemoveAll(id => id.StartsWith("ajolotes:")) > 0)
+            GuardarPendientes(pendientes);
+    }
+
+    public static void NotificarReinicio() => NovedadesCambiadas?.Invoke();
 
     public static void RegistrarNivelCompletado(string id)
     {
@@ -47,7 +106,7 @@ public class ProgresoGaleria : MonoBehaviour
             return;
 
         PlayerPrefs.SetInt(PrefijoCuadro + id, 1);
-        PlayerPrefs.Save();
+        AgregarPendiente("cuadro:" + id);
     }
 
     public static void RegistrarDeposito(
@@ -65,7 +124,7 @@ public class ProgresoGaleria : MonoBehaviour
             return;
 
         PlayerPrefs.SetInt(clave, nuevo);
-        PlayerPrefs.Save();
+        AgregarPendiente("ajolotes:" + idNivel);
     }
 
     public static int TotalAjolotes
@@ -95,6 +154,6 @@ public class ProgresoGaleria : MonoBehaviour
             return;
 
         PlayerPrefs.SetInt(ClaveFinal, 1);
-        PlayerPrefs.Save();
+        AgregarPendiente("final");
     }
 }

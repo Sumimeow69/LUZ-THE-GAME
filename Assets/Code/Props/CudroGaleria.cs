@@ -121,6 +121,7 @@ public class CudroGaleria : MonoBehaviour
 
         avisoE.SetActive(false);
         canvasDetalle.SetActive(true);
+        if (!esCuadroCreditos) ProgresoGaleria.RevisarCuadro(idCuadro);
     }
 
     private void MostrarVersion(bool cristiana)
@@ -130,6 +131,8 @@ public class CudroGaleria : MonoBehaviour
 
         versionSatanica.SetActive(!mostrarCristiana);
         versionCristiana.SetActive(mostrarCristiana);
+        if (abierto && esCuadroCreditos && mostrarCristiana)
+            ProgresoGaleria.RevisarFinal();
 
         if (flechaSiguiente != null)
             flechaSiguiente.SetActive(cristianaDesbloqueada);

@@ -12,6 +12,10 @@ public class transicionescenas : MonoBehaviour
     [Header("Audio risa Start")]
     [SerializeField] private AudioSource risa;
 
+    [Header("Primer Start")]
+    [SerializeField] private string escenaPrimerStart = "Assets/Design/Scenes/PRESENTACION/Presentacion Imagenes.unity";
+    public const string ClaveStartPulsado = "partida.startPulsado";
+
     [Header("Timings")]
     [SerializeField, Min(0f)] private float duracionFadeOut = 1f;
     [SerializeField, Min(0f)] private float esperaEnNegro = 0.2f;
@@ -54,6 +58,24 @@ public class transicionescenas : MonoBehaviour
         IniciarTransicion(indice, true);
     }
 
+    // Solo el boton Start usa esta entrada. Reset Data tambien borra esta preferencia.
+    public void IniciarPartida(int indiceSelector)
+    {
+        if (enTransicion) return;
+        bool primerStart = PlayerPrefs.GetInt(ClaveStartPulsado, 0) == 0;
+        int destino = primerStart ? SceneUtility.GetBuildIndexByScenePath(escenaPrimerStart) : indiceSelector;
+        if (destino < 0)
+        {
+            Debug.LogError($"Agrega '{escenaPrimerStart}' a la Scene List del build.", this);
+            return;
+        }
+        if (IniciarTransicion(destino, true) && primerStart)
+        {
+            PlayerPrefs.SetInt(ClaveStartPulsado, 1);
+            PlayerPrefs.Save();
+        }
+    }
+
     
     public void CambiarEscena()
     {
@@ -66,17 +88,18 @@ public class transicionescenas : MonoBehaviour
         IniciarTransicion(escenaDestino, true);
     }
 
-    private void IniciarTransicion(int indice, bool conRisa)
+    private bool IniciarTransicion(int indice, bool conRisa)
     {
-        if (!ProgresoGaleria.NivelDisponible(indice)) return;
+        if (!ProgresoGaleria.NivelDisponible(indice)) return false;
         if (enTransicion)
-            return;
+            return false;
 
         escenaDestino = indice;
         enTransicion = true;
         negro.blocksRaycasts = true;
 
         StartCoroutine(SalirDeEscena(conRisa));
+        return true;
     }
 
     private IEnumerator SalirDeEscena(bool conRisa)

@@ -27,6 +27,7 @@ public class scenemanagerboton : MonoBehaviour
 
             PlayerPrefs.DeleteAll();
             PlayerPrefs.Save();
+            ProgresoGaleria.NotificarReinicio();
 
     }
 

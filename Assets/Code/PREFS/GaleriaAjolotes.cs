@@ -12,6 +12,8 @@ public class GaleriaAjolotes : MonoBehaviour
     private void OnEnable()
     {
         Actualizar();
+        // Entrar en la galeria acusa recibo de todas las novedades del menu.
+        ProgresoGaleria.RevisarGaleria();
     }
 
     public void Actualizar()
