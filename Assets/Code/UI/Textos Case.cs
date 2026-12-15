@@ -22,12 +22,21 @@ public class TextosCase : MonoBehaviour
     [Header("Elige qué mensaje activa este trigger")]
     [SerializeField] private PasoTutorial paso;
 
+    [Header("Orden secuencial")]
+    [SerializeField] private GameObject siguienteZona;
+
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (!other.CompareTag("Player")) return;
+
+        TutorialTexto.Instancia?.Mostrar(ObtenerTexto(paso));
+
+        if (siguienteZona != null)
         {
-            TutorialTexto.Instancia?.Mostrar(ObtenerTexto(paso));
+            siguienteZona.SetActive(true);
         }
+
+        gameObject.SetActive(false);
     }
 
     public static string ObtenerTexto(PasoTutorial pasoActual)
