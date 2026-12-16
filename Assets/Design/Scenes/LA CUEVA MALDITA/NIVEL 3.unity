@@ -1558,6 +1558,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1444382127}
     - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
+      propertyPath: hikariAlAbrirPasadizo
+      value:
+      objectReference: {fileID: 529276440}
+    - target: {fileID: 4268897635457139555, guid: 9ed1ae15b0859eb459def76cf4dbcee7, type: 3}
       propertyPath: sonidoAperturaPasadizo
       value: 
       objectReference: {fileID: 8300000, guid: 1fc922aa64b87fb45bd64049dbf6a6b0, type: 3}

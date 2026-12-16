@@ -32,6 +32,8 @@ public class Playerinteract : MonoBehaviour
 
     [Header("Pasadizo final opcional")]
     [SerializeField] private GameObject bloquePasadizoFinal;
+    [Tooltip("Hikari de gameplay que se apaga al completar el almacen y abrir este pasadizo.")]
+    [SerializeField] private GameObject hikariAlAbrirPasadizo;
     [Tooltip("Suena una sola vez al abrir el camino, usando la fuente del almacen.")]
     [SerializeField] private AudioClip sonidoAperturaPasadizo;
     [SerializeField, Range(0f, 1f)] private float volumenAperturaPasadizo = 1f;
@@ -744,6 +746,8 @@ public class Playerinteract : MonoBehaviour
             pasadizoFinalAbierto = true;
             completandoNivel = false;
             bloquePasadizoFinal.SetActive(false);
+            if (hikariAlAbrirPasadizo != null)
+                hikariAlAbrirPasadizo.SetActive(false);
             if (fuenteAlmacen != null && sonidoAperturaPasadizo != null)
                 fuenteAlmacen.PlayOneShot(sonidoAperturaPasadizo, volumenAperturaPasadizo);
             yield break;

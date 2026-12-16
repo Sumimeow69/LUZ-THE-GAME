@@ -571,7 +571,7 @@ MonoBehaviour:
   esperaEntreImagenes: 1.5
   duracionFadeOut: 1.5
   esperaUltimaImagen: 3
-  escenaSiguiente: Assets/Design/Scenes/SELECTOR NIVELES/selec nivel scene.unity
+  escenaSiguiente: Assets/Design/Scenes/TUTORIAL JUGABLE/TUTORIAL JUGABLE.unity
 --- !u!1 &328047699
 GameObject:
   m_ObjectHideFlags: 0

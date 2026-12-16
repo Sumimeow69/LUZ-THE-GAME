@@ -29,8 +29,8 @@ public class PresentacionImagenes : MonoBehaviour
     [SerializeField, Min(0f)] private float duracionFadeOut = 1.5f;
     [Tooltip("La ultima imagen se queda al 100% durante este tiempo, despues de disparar su SFX.")]
     [SerializeField, Min(0f)] private float esperaUltimaImagen = 3f;
-    [Tooltip("Destino tras la cinematica. Actualmente el selector; se puede cambiar al tutorial mas adelante.")]
-    [SerializeField] private string escenaSiguiente = "Assets/Design/Scenes/SELECTOR NIVELES/selec nivel scene.unity";
+    [Tooltip("Destino tras la cinematica: tutorial jugable.")]
+    [SerializeField] private string escenaSiguiente = "Assets/Design/Scenes/TUTORIAL JUGABLE/TUTORIAL JUGABLE.unity";
 
     private bool tieneFoco = true;
     private bool aplicacionPausada;
