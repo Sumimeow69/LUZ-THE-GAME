@@ -1,58 +1,58 @@
 fileFormatVersion: 2
-guid: 47c9a290b9ec46b4580596a18d6a9622
+guid: 0b412ca27fda9ca4682322c880061d66
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5438943206225330456
-    second: NuevoLogo_0
+      213: -2917456955597830786
+    second: NuevoLogo 1_0
   - first:
-      213: 1892565878412127334
-    second: NuevoLogo_1
+      213: -4683991990937371700
+    second: NuevoLogo 1_1
   - first:
-      213: 5410551323761289869
-    second: NuevoLogo_2
+      213: -3576596916701757776
+    second: NuevoLogo 1_2
   - first:
-      213: 5732182081544830739
-    second: NuevoLogo_3
+      213: 2645474773339912229
+    second: NuevoLogo 1_3
   - first:
-      213: 6425849944871453015
-    second: NuevoLogo_4
+      213: 7095819127999357407
+    second: NuevoLogo 1_4
   - first:
-      213: 5461882654623245262
-    second: NuevoLogo_5
+      213: 4735056195229878411
+    second: NuevoLogo 1_5
   - first:
-      213: 1776274367534630599
-    second: NuevoLogo_6
+      213: -6435005627505985523
+    second: NuevoLogo 1_6
   - first:
-      213: 1046185096714578766
-    second: NuevoLogo_7
+      213: 6214503299561685843
+    second: NuevoLogo 1_7
   - first:
-      213: 4374150984508709223
-    second: NuevoLogo_8
+      213: 2356752819948595111
+    second: NuevoLogo 1_8
   - first:
-      213: 8209688444412189674
-    second: NuevoLogo_9
+      213: 6952399727240179989
+    second: NuevoLogo 1_9
   - first:
-      213: 3585597240174374688
-    second: NuevoLogo_10
+      213: -4329779912910528863
+    second: NuevoLogo 1_10
   - first:
-      213: -5819111257623766773
-    second: NuevoLogo_11
+      213: -7800295837202621591
+    second: NuevoLogo 1_11
   - first:
-      213: -2308641109593155686
-    second: NuevoLogo_12
+      213: 4983487665612673978
+    second: NuevoLogo 1_12
   - first:
-      213: -3756467532781892099
-    second: NuevoLogo_13
+      213: 3473196741004258695
+    second: NuevoLogo 1_13
   - first:
-      213: 4657908939302987343
-    second: NuevoLogo_14
+      213: -5940335119350290068
+    second: NuevoLogo 1_14
   - first:
-      213: 1348413961734727418
-    second: NuevoLogo_15
+      213: -5441237831405596784
+    second: NuevoLogo 1_15
   - first:
-      213: 8303972512501317836
-    second: NuevoLogo_16
+      213: 6962301174876166182
+    second: NuevoLogo 1_16
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -161,7 +161,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NuevoLogo_0
+      name: NuevoLogo 1_0
       rect:
         serializedVersion: 2
         x: 3
@@ -176,39 +176,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 811c59087020b7b40800000000000000
-      internalID: 5438943206225330456
+      spriteID: e7549123b5c1387d0800000000000000
+      internalID: -2917456955597830786
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_1
+      name: NuevoLogo 1_1
       rect:
         serializedVersion: 2
-        x: 70
-        y: 87
-        width: 59
-        height: 89
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66ca7c0a3aeb34a10800000000000000
-      internalID: 1892565878412127334
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NuevoLogo_2
-      rect:
-        serializedVersion: 2
-        x: 82
+        x: 36
         y: 0
         width: 72
         height: 89
@@ -220,14 +198,36 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d8aafcb33c3261b40800000000000000
-      internalID: 5410551323761289869
+      spriteID: ccb3761e91e1ffeb0800000000000000
+      internalID: -4683991990937371700
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_3
+      name: NuevoLogo 1_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 99
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0befb3bcd006d5ec0800000000000000
+      internalID: -3576596916701757776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NuevoLogo 1_3
       rect:
         serializedVersion: 2
         x: 133
@@ -242,19 +242,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 31fb6569b3dcc8f40800000000000000
-      internalID: 5732182081544830739
+      spriteID: 528be2f3a4d96b420800000000000000
+      internalID: 2645474773339912229
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_4
+      name: NuevoLogo 1_4
       rect:
         serializedVersion: 2
-        x: 160
+        x: 168
         y: 0
-        width: 55
+        width: 57
         height: 89
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -264,14 +264,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 751c600ba743d2950800000000000000
-      internalID: 6425849944871453015
+      spriteID: fd1e2d2d6e9697260800000000000000
+      internalID: 7095819127999357407
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_5
+      name: NuevoLogo 1_5
       rect:
         serializedVersion: 2
         x: 184
@@ -286,20 +286,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ec3afa906518ccb40800000000000000
-      internalID: 5461882654623245262
+      spriteID: b88803ca58c46b140800000000000000
+      internalID: 4735056195229878411
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_6
+      name: NuevoLogo 1_6
       rect:
         serializedVersion: 2
-        x: 214
+        x: 229
         y: 0
-        width: 57
-        height: 89
+        width: 62
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -308,14 +308,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7c6888c402896a810800000000000000
-      internalID: 1776274367534630599
+      spriteID: d08bdd4d97442b6a0800000000000000
+      internalID: -6435005627505985523
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_7
+      name: NuevoLogo 1_7
       rect:
         serializedVersion: 2
         x: 244
@@ -330,20 +330,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e4beaf27dcbc48e00800000000000000
-      internalID: 1046185096714578766
+      spriteID: 3530ed933d95e3650800000000000000
+      internalID: 6214503299561685843
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_8
+      name: NuevoLogo 1_8
       rect:
         serializedVersion: 2
-        x: 275
+        x: 291
         y: 0
-        width: 62
-        height: 88
+        width: 57
+        height: 89
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -352,14 +352,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7691199252b14bc30800000000000000
-      internalID: 4374150984508709223
+      spriteID: 7a7af60043ed4b020800000000000000
+      internalID: 2356752819948595111
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_9
+      name: NuevoLogo 1_9
       rect:
         serializedVersion: 2
         x: 305
@@ -374,19 +374,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aeb51d5b42caee170800000000000000
-      internalID: 8209688444412189674
+      spriteID: 5117cae67b2eb7060800000000000000
+      internalID: 6952399727240179989
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_10
+      name: NuevoLogo 1_10
       rect:
         serializedVersion: 2
-        x: 337
+        x: 347
         y: 0
-        width: 57
+        width: 59
         height: 89
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -396,14 +396,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 02fe63051b992c130800000000000000
-      internalID: 3585597240174374688
+      spriteID: 1ae985ffb1889e3c0800000000000000
+      internalID: -4329779912910528863
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_11
+      name: NuevoLogo 1_11
       rect:
         serializedVersion: 2
         x: 367
@@ -418,20 +418,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b09dbd4642d5e3fa0800000000000000
-      internalID: -5819111257623766773
+      spriteID: 96b54988348cfb390800000000000000
+      internalID: -7800295837202621591
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_12
+      name: NuevoLogo 1_12
       rect:
         serializedVersion: 2
-        x: 393
+        x: 404
         y: 0
-        width: 59
-        height: 89
+        width: 62
+        height: 88
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -440,14 +440,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a9716dc742f06ffd0800000000000000
-      internalID: -2308641109593155686
+      spriteID: ab35263d0a7e82540800000000000000
+      internalID: 4983487665612673978
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_13
+      name: NuevoLogo 1_13
       rect:
         serializedVersion: 2
         x: 431
@@ -462,17 +462,17 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dfd4f3a7ea85edbc0800000000000000
-      internalID: -3756467532781892099
+      spriteID: 78d6a9eb806433030800000000000000
+      internalID: 3473196741004258695
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_14
+      name: NuevoLogo 1_14
       rect:
         serializedVersion: 2
-        x: 451
+        x: 465
         y: 0
         width: 48
         height: 89
@@ -484,14 +484,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f46654b608734a040800000000000000
-      internalID: 4657908939302987343
+      spriteID: c692954aea0bf8da0800000000000000
+      internalID: -5940335119350290068
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_15
+      name: NuevoLogo 1_15
       rect:
         serializedVersion: 2
         x: 483
@@ -506,14 +506,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: af6206f9a5786b210800000000000000
-      internalID: 1348413961734727418
+      spriteID: 09f07a07507dc74b0800000000000000
+      internalID: -5441237831405596784
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NuevoLogo_16
+      name: NuevoLogo 1_16
       rect:
         serializedVersion: 2
         x: 538
@@ -528,8 +528,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cc0cf38f003ad3370800000000000000
-      internalID: 8303972512501317836
+      spriteID: 62857cbd7001f9060800000000000000
+      internalID: 6962301174876166182
       vertices: []
       indices: 
       edges: []
@@ -548,23 +548,23 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NuevoLogo_0: 5438943206225330456
-      NuevoLogo_1: 1892565878412127334
-      NuevoLogo_10: 3585597240174374688
-      NuevoLogo_11: -5819111257623766773
-      NuevoLogo_12: -2308641109593155686
-      NuevoLogo_13: -3756467532781892099
-      NuevoLogo_14: 4657908939302987343
-      NuevoLogo_15: 1348413961734727418
-      NuevoLogo_16: 8303972512501317836
-      NuevoLogo_2: 5410551323761289869
-      NuevoLogo_3: 5732182081544830739
-      NuevoLogo_4: 6425849944871453015
-      NuevoLogo_5: 5461882654623245262
-      NuevoLogo_6: 1776274367534630599
-      NuevoLogo_7: 1046185096714578766
-      NuevoLogo_8: 4374150984508709223
-      NuevoLogo_9: 8209688444412189674
+      NuevoLogo 1_0: -2917456955597830786
+      NuevoLogo 1_1: -4683991990937371700
+      NuevoLogo 1_10: -4329779912910528863
+      NuevoLogo 1_11: -7800295837202621591
+      NuevoLogo 1_12: 4983487665612673978
+      NuevoLogo 1_13: 3473196741004258695
+      NuevoLogo 1_14: -5940335119350290068
+      NuevoLogo 1_15: -5441237831405596784
+      NuevoLogo 1_16: 6962301174876166182
+      NuevoLogo 1_2: -3576596916701757776
+      NuevoLogo 1_3: 2645474773339912229
+      NuevoLogo 1_4: 7095819127999357407
+      NuevoLogo 1_5: 4735056195229878411
+      NuevoLogo 1_6: -6435005627505985523
+      NuevoLogo 1_7: 6214503299561685843
+      NuevoLogo 1_8: 2356752819948595111
+      NuevoLogo 1_9: 6952399727240179989
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
