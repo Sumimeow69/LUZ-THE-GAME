@@ -48,7 +48,7 @@ public class TextosCase : MonoBehaviour
             case PasoTutorial.M02_FindAnotherWay:
                 return "You'll need to find another way";
             case PasoTutorial.M03_UsePaintingE:
-                return "Use the painting, travel with \"E\"";
+                return "Use the paintings to travel, enter with \"E\"";
             case PasoTutorial.M04_ChangePaintingsWASD:
                 return "Change paintings with \"WASD\"";
             case PasoTutorial.M05_ExitPaintingE:

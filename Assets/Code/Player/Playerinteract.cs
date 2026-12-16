@@ -98,7 +98,7 @@ public class Playerinteract : MonoBehaviour
     [SerializeField, Min(0f)] private float duracionCamaraEntradaCuadro = 0.25f;
 
     private bool bloqueadoPorPresentacionHikari;
-    private bool entrandoAlCuadro = false;
+    public bool entrandoAlCuadro = false;
     private cuadroscript cuadroSaliendo;
 
     [Header("Luz al entrar y salir de cuadros")]
