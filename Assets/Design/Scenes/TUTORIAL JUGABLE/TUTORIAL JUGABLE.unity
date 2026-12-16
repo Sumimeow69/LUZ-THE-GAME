@@ -137,7 +137,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &74946914
 Transform:
   m_ObjectHideFlags: 0
@@ -213,6 +213,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 8
   siguienteZona: {fileID: 1185750925}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &74946917
 SpriteRenderer:
   serializedVersion: 2
@@ -453,7 +455,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &190250392
 Transform:
   m_ObjectHideFlags: 0
@@ -529,6 +531,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 3
   siguienteZona: {fileID: 1920435457}
+  activacion: 1
+  cuadroRequerido: {fileID: 956989451}
 --- !u!212 &190250395
 SpriteRenderer:
   serializedVersion: 2
@@ -725,7 +729,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &324695168
 Transform:
   m_ObjectHideFlags: 0
@@ -801,6 +805,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 1
   siguienteZona: {fileID: 2052728023}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &324695171
 SpriteRenderer:
   serializedVersion: 2
@@ -997,7 +1003,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &425905305
 Transform:
   m_ObjectHideFlags: 0
@@ -1073,6 +1079,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 10
   siguienteZona: {fileID: 1041253785}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &425905308
 SpriteRenderer:
   serializedVersion: 2
@@ -1150,7 +1158,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &427890037
 Transform:
   m_ObjectHideFlags: 0
@@ -1226,6 +1234,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 6
   siguienteZona: {fileID: 939406705}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &427890040
 SpriteRenderer:
   serializedVersion: 2
@@ -15183,7 +15193,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &762179248
 Transform:
   m_ObjectHideFlags: 0
@@ -15259,6 +15269,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 12
   siguienteZona: {fileID: 0}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &762179251
 SpriteRenderer:
   serializedVersion: 2
@@ -15451,7 +15463,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &899386950
 Transform:
   m_ObjectHideFlags: 0
@@ -15527,6 +15539,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 5
   siguienteZona: {fileID: 427890036}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &899386953
 SpriteRenderer:
   serializedVersion: 2
@@ -15615,7 +15629,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &939406706
 Transform:
   m_ObjectHideFlags: 0
@@ -15691,6 +15705,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 7
   siguienteZona: {fileID: 955726075}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &939406709
 SpriteRenderer:
   serializedVersion: 2
@@ -15768,7 +15784,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &955726076
 Transform:
   m_ObjectHideFlags: 0
@@ -15844,6 +15860,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 8
   siguienteZona: {fileID: 74946913}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &955726079
 SpriteRenderer:
   serializedVersion: 2
@@ -16197,7 +16215,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1041253786
 Transform:
   m_ObjectHideFlags: 0
@@ -16273,6 +16291,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 11
   siguienteZona: {fileID: 762179247}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &1041253789
 SpriteRenderer:
   serializedVersion: 2
@@ -16469,7 +16489,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1185750926
 Transform:
   m_ObjectHideFlags: 0
@@ -16545,6 +16565,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 9
   siguienteZona: {fileID: 425905304}
+  activacion: 1
+  cuadroRequerido: {fileID: 1884605207}
 --- !u!212 &1185750929
 SpriteRenderer:
   serializedVersion: 2
@@ -19251,6 +19273,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 0
   siguienteZona: {fileID: 324695167}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!1001 &1842516058
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19431,7 +19455,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1920435458
 Transform:
   m_ObjectHideFlags: 0
@@ -19507,6 +19531,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 4
   siguienteZona: {fileID: 899386949}
+  activacion: 1
+  cuadroRequerido: {fileID: 909096507}
 --- !u!212 &1920435461
 SpriteRenderer:
   serializedVersion: 2
@@ -20049,7 +20075,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2052728024
 Transform:
   m_ObjectHideFlags: 0
@@ -20125,6 +20151,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZonaTutorialCodigo
   paso: 2
   siguienteZona: {fileID: 190250391}
+  activacion: 0
+  cuadroRequerido: {fileID: 0}
 --- !u!212 &2052728027
 SpriteRenderer:
   serializedVersion: 2

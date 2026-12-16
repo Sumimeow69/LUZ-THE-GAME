@@ -620,10 +620,11 @@ public class Playerinteract : MonoBehaviour
         teclaTPPendiente = -1;
     }
 
-    public bool EstaDentroDelCuadro()
-    {
-        return cuadroActual != null && cuadroActual.IsInside;
-    }
+    // Estado logico: el sprite/collider de Jesus no tiene que estar sobre el cuadro.
+    public bool DentroDeCuadro => cuadroActual != null && cuadroActual.IsInside;
+    public cuadroscript CuadroActual => DentroDeCuadro ? cuadroActual : null;
+
+    public bool EstaDentroDelCuadro() => DentroDeCuadro;
 
     private string NumeroConSprites(int numero)
     {

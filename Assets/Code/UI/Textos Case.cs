@@ -17,25 +17,60 @@ public enum PasoTutorial
     M13_StoreThemE
 }
 
+public enum ActivacionTextoTutorial
+{
+    EntrarEnZona,
+    DentroDeCuadro
+}
+
 public class TextosCase : MonoBehaviour
 {
-    [Header("Elige qué mensaje activa este trigger")]
+    [Header("Elige quÃ© mensaje activa este trigger")]
     [SerializeField] private PasoTutorial paso;
 
     [Header("Orden secuencial")]
     [SerializeField] private GameObject siguienteZona;
 
+    [Header("Como se activa el mensaje")]
+    [SerializeField] private ActivacionTextoTutorial activacion;
+    [Tooltip("Arrastra aqui el objeto que tiene cuadroscript. Si queda vacio, comprueba el cuadro situado dentro de esta zona.")]
+    [SerializeField] private cuadroscript cuadroRequerido;
+
+    private Playerinteract jugador;
+    private Collider2D zona;
+    private bool activado;
+
+    private void OnEnable()
+    {
+        zona = GetComponent<Collider2D>();
+        jugador = FindFirstObjectByType<Playerinteract>();
+    }
+
+    private void Update()
+    {
+        if (activacion != ActivacionTextoTutorial.DentroDeCuadro || activado) return;
+        if (jugador == null) jugador = FindFirstObjectByType<Playerinteract>();
+        if (jugador == null || !jugador.DentroDeCuadro) return;
+
+        cuadroscript actual = jugador.CuadroActual;
+        bool coincide = cuadroRequerido != null
+            ? actual == cuadroRequerido
+            : zona != null && zona.OverlapPoint(actual.transform.position);
+        if (coincide) ActivarMensaje();
+    }
+
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!other.CompareTag("Player")) return;
+        if (activacion != ActivacionTextoTutorial.EntrarEnZona || !other.CompareTag("Player")) return;
+        ActivarMensaje();
+    }
 
+    private void ActivarMensaje()
+    {
+        if (activado) return;
+        activado = true;
         TutorialTexto.Instancia?.Mostrar(ObtenerTexto(paso));
-
-        if (siguienteZona != null)
-        {
-            siguienteZona.SetActive(true);
-        }
-
+        if (siguienteZona != null) siguienteZona.SetActive(true);
         gameObject.SetActive(false);
     }
 
