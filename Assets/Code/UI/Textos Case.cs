@@ -95,7 +95,7 @@ public class TextosCase : MonoBehaviour
             case PasoTutorial.M08_GetThemToSafety:
                 return "Excellent! now get them to safety";
             case PasoTutorial.M09_TravelPaintingsAgain:
-                return "Seems like you will need to travel thorugh paintings again";
+                return "Seems like you will need to travel through paintings again";
             case PasoTutorial.M10_AxolotlsCantFollow:
                 return "Oh no! The Axolotls can't follow you here!";
             case PasoTutorial.M11_GatherThemAgain:

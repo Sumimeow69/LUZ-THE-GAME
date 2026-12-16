@@ -137,7 +137,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &74946914
 Transform:
   m_ObjectHideFlags: 0
@@ -455,7 +455,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &190250392
 Transform:
   m_ObjectHideFlags: 0
@@ -729,7 +729,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &324695168
 Transform:
   m_ObjectHideFlags: 0
@@ -1003,7 +1003,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &425905305
 Transform:
   m_ObjectHideFlags: 0
@@ -1158,7 +1158,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &427890037
 Transform:
   m_ObjectHideFlags: 0
@@ -15193,7 +15193,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &762179248
 Transform:
   m_ObjectHideFlags: 0
@@ -15377,17 +15377,6 @@ Transform:
   - {fileID: 492091218}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &855747173 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1404147396996127541, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-  m_PrefabInstance: {fileID: 1012135064}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a5ca73dbd4c57448b2cd3bcf1187387, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::cuadroscript
 --- !u!1001 &879805263
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15463,7 +15452,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &899386950
 Transform:
   m_ObjectHideFlags: 0
@@ -15629,7 +15618,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &939406706
 Transform:
   m_ObjectHideFlags: 0
@@ -15784,7 +15773,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &955726076
 Transform:
   m_ObjectHideFlags: 0
@@ -15999,107 +15988,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3385723670303054936, guid: cb71f300304aaf6418f1cd3f471381d7, type: 3}
   m_PrefabInstance: {fileID: 976734464}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &1012135064
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 17.59
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.75
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 965514236221964104, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1762034065631359919, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_Name
-      value: CUADRO SATANICO (2B)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1788575166378396174, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4307136458815684836, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_Name
-      value: CUADRO 2B
-      objectReference: {fileID: 0}
-    - target: {fileID: 4307136458815684836, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4709023762491494499, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5099478755018567753, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: cuadroDestino
-      value: 
-      objectReference: {fileID: 1884605207}
-    - target: {fileID: 6617759237930205489, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7792616159619077661, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8180998172711223163, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
 --- !u!1001 &1029764533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16160,10 +16048,14 @@ PrefabInstance:
       propertyPath: m_LocalScale.y
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2709090527048065276, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4151259370774037922, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: cuadroDestino
       value: 
-      objectReference: {fileID: 855747173}
+      objectReference: {fileID: 0}
     - target: {fileID: 4307136458815684836, guid: e248e3f500c267443a048f7a53f7a26b, type: 3}
       propertyPath: m_Name
       value: CUADRO 2A
@@ -16215,7 +16107,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1041253786
 Transform:
   m_ObjectHideFlags: 0
@@ -16489,7 +16381,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1185750926
 Transform:
   m_ObjectHideFlags: 0
@@ -19455,7 +19347,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1920435458
 Transform:
   m_ObjectHideFlags: 0
@@ -20075,7 +19967,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2052728024
 Transform:
   m_ObjectHideFlags: 0
@@ -20229,7 +20121,6 @@ SceneRoots:
   - {fileID: 1926527762}
   - {fileID: 1999874776}
   - {fileID: 1029764533}
-  - {fileID: 1012135064}
   - {fileID: 80142932}
   - {fileID: 1344657721}
   - {fileID: 1367385829}
