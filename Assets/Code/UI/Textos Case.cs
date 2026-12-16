@@ -2,19 +2,19 @@ using UnityEngine;
 
 public enum PasoTutorial
 {
-    M01_FindAxolotls,
-    M02_FindAnotherWay,
-    M03_UsePaintingE,
-    M04_ChangePaintingsWASD,
-    M05_ExitPaintingE,
-    M06_GotFirstAxolotl,
-    M07_OneMoreToGo,
-    M08_GetThemToSafety,
-    M09_TravelPaintingsAgain,
-    M10_AxolotlsCantFollow,
-    M11_GatherThemAgain,
-    M12_ClearTheWay,
-    M13_StoreThemE
+    N1_FindAxolotls,
+    N2_FindAnotherWay,
+    N3_UsePaintingE,
+    N4_ChangePaintingsWASD,
+    N5_ExitPaintingE,
+    N6_CollectTheAxolotls,
+    N7_OneMoreToGo,
+    N8_GetThemToSafety,
+    N9_TravelPaintingsAgain,
+    N10_AxolotlsCantFollow,
+    N11_GatherThemAgain,
+    N12_ClearTheWay,
+    N13_StoreThemE
 }
 
 public enum ActivacionTextoTutorial
@@ -26,10 +26,18 @@ public enum ActivacionTextoTutorial
 public class TextosCase : MonoBehaviour
 {
     [Header("Elige qué mensaje activa este trigger")]
+    [SerializeField] private bool mostrarTextoPropio = true;
     [SerializeField] private PasoTutorial paso;
 
     [Header("Orden secuencial")]
+    [Tooltip("Opcional: si este trigger pertenece a un grupo (ej. 3 triggers), arrastra aquí el GrupoTriggersTutorial.")]
+    [SerializeField] private GrupoTriggersTutorial grupoPadre;
+    [Tooltip("Solo se usa si Grupo Padre está vacío. Si está en un grupo, pon Siguiente Zona en el GrupoTriggersTutorial.")]
     [SerializeField] private GameObject siguienteZona;
+    [Tooltip("Opcional: desvanece y apaga una lista de objetos al activarse este trigger.")]
+    [SerializeField] private Desvaneceritems desvanecerObjetos;
+    [Tooltip("Opcional: CircleCollider2D especifico que se desactivara cuando se active este mensaje.")]
+    [SerializeField] private CircleCollider2D circleColliderADesactivar;
 
     [Header("Como se activa el mensaje")]
     [SerializeField] private ActivacionTextoTutorial activacion;
@@ -69,8 +77,28 @@ public class TextosCase : MonoBehaviour
     {
         if (activado) return;
         activado = true;
-        TutorialTexto.Instancia?.Mostrar(ObtenerTexto(paso));
-        if (siguienteZona != null) siguienteZona.SetActive(true);
+
+        if (mostrarTextoPropio)
+        {
+            TutorialTexto.Instancia?.Mostrar(ObtenerTexto(paso));
+        }
+
+        if (circleColliderADesactivar != null) circleColliderADesactivar.enabled = false;
+
+        if (desvanecerObjetos != null)
+        {
+            desvanecerObjetos.IniciarDesvanecimiento();
+        }
+
+        if (grupoPadre != null)
+        {
+            grupoPadre.RegistrarTriggerCompletado();
+        }
+        else if (siguienteZona != null)
+        {
+            siguienteZona.SetActive(true);
+        }
+
         gameObject.SetActive(false);
     }
 
@@ -78,31 +106,31 @@ public class TextosCase : MonoBehaviour
     {
         switch (pasoActual)
         {
-            case PasoTutorial.M01_FindAxolotls:
+            case PasoTutorial.N1_FindAxolotls:
                 return "Find the axolotls!";
-            case PasoTutorial.M02_FindAnotherWay:
+            case PasoTutorial.N2_FindAnotherWay:
                 return "You'll need to find another way";
-            case PasoTutorial.M03_UsePaintingE:
+            case PasoTutorial.N3_UsePaintingE:
                 return "Use the paintings to travel, enter with \"E\"";
-            case PasoTutorial.M04_ChangePaintingsWASD:
+            case PasoTutorial.N4_ChangePaintingsWASD:
                 return "Change paintings with \"WASD\"";
-            case PasoTutorial.M05_ExitPaintingE:
+            case PasoTutorial.N5_ExitPaintingE:
                 return "Great! now go for it! exit with \"E\"";
-            case PasoTutorial.M06_GotFirstAxolotl:
-                return "You got the first one! Save them all!";
-            case PasoTutorial.M07_OneMoreToGo:
+            case PasoTutorial.N6_CollectTheAxolotls:
+                return "Collect the Axolotls";
+            case PasoTutorial.N7_OneMoreToGo:
                 return "One more to go...";
-            case PasoTutorial.M08_GetThemToSafety:
+            case PasoTutorial.N8_GetThemToSafety:
                 return "Excellent! now get them to safety";
-            case PasoTutorial.M09_TravelPaintingsAgain:
+            case PasoTutorial.N9_TravelPaintingsAgain:
                 return "Seems like you will need to travel through paintings again";
-            case PasoTutorial.M10_AxolotlsCantFollow:
+            case PasoTutorial.N10_AxolotlsCantFollow:
                 return "Oh no! The Axolotls can't follow you here!";
-            case PasoTutorial.M11_GatherThemAgain:
+            case PasoTutorial.N11_GatherThemAgain:
                 return "Gather them again!";
-            case PasoTutorial.M12_ClearTheWay:
-                return "Let's clear the way... Now you can go!";
-            case PasoTutorial.M13_StoreThemE:
+            case PasoTutorial.N12_ClearTheWay:
+                return "Let's clear the way";
+            case PasoTutorial.N13_StoreThemE:
                 return "They will be safe here, store them with \"E\"";
             default:
                 return string.Empty;
